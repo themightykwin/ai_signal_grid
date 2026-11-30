@@ -1,6 +1,148 @@
 {
-  "updatedAt": "2026-11-27T08:00:00-06:00",
+  "updatedAt": "2026-11-30T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-11-30",
+      "headline": "Monday Signal Brief",
+      "lead": "The first hard Black Friday numbers on AI shopping are in, and they point the same way. Adobe says AI-referred visitors converted 68% better than everyone else, Salesforce says sites with shopper agents grew more than twice as fast, and Forter counted 113 times more orders placed by agents, most of them through ordinary store pages. The checkout plumbing is catching up too, with AWS giving developers a payments layer for on-site shopping agents.",
+      "items": [
+        {
+          "id": "adobe-black-friday-ai-traffic-converts-68-nov30",
+          "category": "agentic-commerce",
+          "title": "Adobe: AI-referred shoppers converted 68% better than other traffic on a record $13.1B Black Friday",
+          "source": "CMSWire",
+          "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+          "summary": "Adobe Analytics' final Black Friday figures put US online spending at $13.1 billion, up 11.1%, with traffic from AI chat services and browsers up 100% year over year. Those AI-referred visits converted 68% better than non-AI traffic such as social and paid search, up from a 38% gap last year, and generated 126% more revenue per visit. AI referrals now behave like a high-intent channel, so it is worth tracking them separately in analytics and checking how your products show up in AI answers.",
+          "tags": [
+            "adobe",
+            "black-friday",
+            "ai-referrals",
+            "conversion",
+            "analytics"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-11-28"
+        },
+        {
+          "id": "salesforce-black-friday-agent-sites-grew-11-nov30",
+          "category": "agentic-commerce",
+          "title": "Salesforce: retail sites with AI shopper agents grew Black Friday sales 11%, versus 4.8% for sites without",
+          "source": "FourWeekMBA",
+          "url": "https://fourweekmba.com/ai-salesforce-agent-sites-grew-11-on-an-82-7b-black-friday/",
+          "summary": "Salesforce said global online sales hit a record $82.7 billion on Black Friday, up 5%, including $19.1 billion in the US. Sites with an on-site AI shopper agent grew sales 11% against 4.8% for sites without one, and shoppers who used an agent spent $209 per order versus $141. The comparison is between groups of sites rather than proof that agents caused the lift, but it is the clearest early read on what on-site assistants do to order value.",
+          "tags": [
+            "salesforce",
+            "black-friday",
+            "shopping-agents",
+            "aov",
+            "onsite-ai"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-11-29"
+        },
+        {
+          "id": "forter-cyber-week-agent-orders-113x-nov30",
+          "category": "agentic-commerce",
+          "title": "Forter: AI agents placed 113x more Cyber Week orders, with Meta's Muse taking 53% of them",
+          "source": "Agentic Feed",
+          "url": "https://agenticfeed.io/forter-cyber-week-ai-agent-orders-113x/",
+          "summary": "Fraud-prevention firm Forter said AI agents completed 113 times as many orders on its merchant network from Thanksgiving through Nov. 29 as a year earlier, with an average agent order of $224 against $99 for orders people placed directly. Meta's Muse placed 53% of agent orders from Nov. 22 to 28, ahead of Grok at 19% and ChatGPT at 18%, and most agent orders went through ordinary store pages rather than new checkout protocols. That makes bot rules, page speed and clean checkout flows an agent-readiness issue, not just a fraud setting.",
+          "tags": [
+            "forter",
+            "meta",
+            "muse",
+            "agent-orders",
+            "fraud",
+            "checkout"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-11-29"
+        },
+        {
+          "id": "shopify-black-friday-7-6b-ai-traffic-5-7x-nov30",
+          "category": "agentic-commerce",
+          "title": "Shopify merchants sold $7.6B on Black Friday as AI-referred traffic to stores rose nearly 5.7 times",
+          "source": "The Checkout",
+          "url": "https://www.thecheckout.eu/article/shopify-black-friday-2026",
+          "summary": "Shopify merchants sold $7.6 billion worldwide on Black Friday, up 21% (23% at constant currency), peaking at $6.8 million a minute with an average cart of $120.09. AI-referred traffic to Shopify stores was up nearly 5.7 times on the day. Apparel led UK orders by category, with T-shirts, hoodies and coats at the top.",
+          "tags": [
+            "shopify",
+            "black-friday",
+            "ai-referrals",
+            "bfcm"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "id": "shopify-shop-app-agent-sales-3-3x-nov30",
+          "category": "ai-merchandising",
+          "title": "Shopify says agent-driven Shop app sales rose 3.3x, and that agents \"reward specificity\"",
+          "source": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/11/28/shopify-says-ai-shopping-agents-are-selling-3-3x-more-than-last-black-friday/",
+          "summary": "Shopify president Harley Finkelstein said Shop app sales that came through AI agents were up about 3.3 times from last Black Friday, without giving a dollar figure. He said agents reward specificity, and that 74% of AI-driven purchases last quarter came from outside Shopify's top 100 categories. For niche and long-tail brands, detailed product attributes and plain-language descriptions are what get a product picked.",
+          "tags": [
+            "shopify",
+            "shop-app",
+            "shopping-agents",
+            "product-data",
+            "long-tail"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-11-28"
+        },
+        {
+          "id": "aws-agentcore-payments-stripe-paypal-amazon-pay-nov30",
+          "category": "agentic-commerce",
+          "title": "AWS launches AgentCore payments so on-site shopping agents can check out with Stripe, PayPal and Amazon Pay",
+          "source": "AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+          "summary": "AWS added payments to Amazon Bedrock AgentCore, letting developers add checkout to their existing shopping agents and connect them to Stripe, PayPal and Amazon Pay. Every charge needs the buyer's approval of the exact items and total, card details stay in the provider's own form, and merchants set spending limits and can charge now or capture later. Brands building their own assistant no longer have to hand the shopper off to a separate checkout page.",
+          "tags": [
+            "aws",
+            "agentcore",
+            "payments",
+            "stripe",
+            "paypal",
+            "amazon-pay"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-11-29"
+        },
+        {
+          "id": "meta-muse-20m-downloads-top-free-app-nov30",
+          "category": "ai-foundations",
+          "title": "Meta's Muse passes 20 million downloads and tops the US free app chart after Black Friday week",
+          "source": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/meta-s-alexandr-wang-flags-muse-growth-reports-say-muse-placed-53-of-agentic-ai-orders-during-black-friday-week/cNR4egHR9Fe",
+          "summary": "Meta chief AI officer Alexandr Wang shared a J.P. Morgan note saying Muse downloads have passed 20 million since its September launch, with record daily downloads of 600,000 on Nov. 22 per Sensor Tower. Muse was the top free app in the US as of Sunday, ahead of ChatGPT and Claude. Its audience is growing faster just as it becomes a buying channel, so brands on Meta should check whether their catalog is reachable by it.",
+          "tags": [
+            "meta",
+            "muse",
+            "adoption",
+            "shopping-agents"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "id": "openai-chatgpt-unified-chat-work-limits-nov30",
+          "category": "ai-foundations",
+          "title": "OpenAI tests a unified ChatGPT Chat and Work experience with shared usage limits starting in December",
+          "source": "The Daily Observer",
+          "url": "https://observerbd.com/news/609633",
+          "summary": "OpenAI is testing a single ChatGPT experience that merges everyday chat with Work features for research, analysis, files and multi-step tasks, starting with a small group of Pro users. It plans shared usage limits across Chat, Work and Codex for Plus, Pro and Business plans from December. Teams that lean on ChatGPT for heavy analysis or content work should watch whether the shared quota runs out faster.",
+          "tags": [
+            "openai",
+            "chatgpt",
+            "usage-limits",
+            "workflows"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-11-29"
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "headline": "Friday Signal Brief",
