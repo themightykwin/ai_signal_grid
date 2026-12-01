@@ -1,6 +1,113 @@
 {
-  "updatedAt": "2026-11-30T08:00:00-06:00",
+  "updatedAt": "2026-12-01T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-12-01",
+      "headline": "Tuesday Signal Brief",
+      "lead": "The holiday weekend showed where AI shopping still breaks: the last step. Reuters' test of Meta's Muse hit 11 checkout dead ends on bot blockers, login walls and retailers that refuse agent orders, even as Adobe expected AI-driven retail traffic to jump 88% on Cyber Monday. Google pushed its agent checkout into two more countries, and Klaviyo's numbers show brands already handing last-minute campaign work to AI.",
+      "items": [
+        {
+          "id": "reuters-muse-test-checkout-dead-ends-dec01",
+          "category": "agentic-commerce",
+          "title": "Reuters' holiday test of Meta's Muse hit 11 checkout dead ends from bot blockers, login walls and retailers that refuse agents",
+          "source": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/metas-ai-agent-muse-hit-194500856.html",
+          "summary": "Reuters gave Muse a $200 budget to buy gifts for five people between Nov. 9 and Nov. 20. It stayed on budget and bought several items, but failed 11 times while finalizing purchases, blocked by site security, Walmart's sign-in requirement and retailers such as Kohl's that don't support third-party agent checkout, while Amazon asked to be excluded entirely. If an agent can't finish on your site it moves to one where it can, so test your bot rules and checkout with an agent rather than assuming you're open.",
+          "tags": [
+            "meta",
+            "muse",
+            "shopping-agents",
+            "checkout",
+            "bot-management"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "id": "klaviyo-composer-black-friday-results-dec01",
+          "category": "marketing-automation",
+          "title": "Klaviyo says Composer built 42,000+ flows in November and drove $45M+ in attributed revenue over Black Friday week",
+          "source": "Klaviyo",
+          "url": "https://www.klaviyo.com/blog/ai-agents-black-friday-2026",
+          "summary": "Klaviyo reports that campaigns and flows built with its Composer agent generated more than $45 million in Klaviyo-attributed revenue from Nov. 23 to 28, including more than $12 million on Black Friday, with flows making up 65% of that. Seventy percent of Composer-built campaigns sent that week were created the day of or the day before, and its Customer Agent handled 1.8 times its usual conversation volume on Black Friday. These are vendor figures, but they show where teams are already trusting AI: fast campaign builds and always-on flows.",
+          "tags": [
+            "klaviyo",
+            "composer",
+            "email",
+            "flows",
+            "black-friday"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "id": "google-ai-mode-checkout-australia-india-dec01",
+          "category": "agentic-commerce",
+          "title": "Google expands AI Mode checkout beyond the US to eligible retailers in Australia and India",
+          "source": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ai-mode-checkout-us-australia-india-42654.html",
+          "summary": "Google updated its help documentation to say shoppers can now check out with eligible US, Australian and Indian retailers directly from product listings in AI Mode. The feature runs on Google's Universal Commerce Protocol (UCP), which launched earlier this year in the US. Brands selling into these markets should check their Merchant Center eligibility for UCP-powered checkout before agent purchases become routine there.",
+          "tags": [
+            "google",
+            "ai-mode",
+            "ucp",
+            "checkout",
+            "international"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "id": "adobe-cyber-monday-ai-traffic-88-dec01",
+          "category": "agentic-commerce",
+          "title": "Adobe expected Cyber Monday to hit up to $15.6B online, with AI-driven traffic to retail sites up 88%",
+          "source": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economic-indicators/cyber-monday-online-spend-set-to-hit-over-15-billion-adobe-analytics-forecasts-5056019",
+          "summary": "Adobe Analytics raised its Cyber Monday forecast to $15.2 billion to $15.6 billion, the biggest online shopping day of 2026, with $8.7 billion spent by 5 p.m. ET, up 8.7% year over year. Adobe said AI-driven traffic to retail sites was set to jump 88% on the day, and Target said its Ask Target assistant got nearly three times as many messages on Black Friday as last year. Shoppers are using AI for deal hunting, so make sure promotions and prices are readable on product pages, not hidden in banners or images.",
+          "tags": [
+            "adobe",
+            "cyber-monday",
+            "ai-traffic",
+            "target",
+            "holiday"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-11-30"
+        },
+        {
+          "id": "openai-codex-cloud-browser-desktop-control-dec01",
+          "category": "ai-foundations",
+          "title": "OpenAI's Codex can now control a browser and desktop in the cloud to build and test web apps",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+          "summary": "Codex Cloud can now use a browser and desktop on an OpenAI virtual machine to build features, test them and reproduce bugs, and tasks keep running after you close your laptop. Users can watch it work, open the result through a private preview link or SSH into the VM, and Plus, Pro and Business customers can start an environment without a repository. For store teams, that means storefront fixes and bug reports can be reproduced and tested by an agent before a developer picks them up.",
+          "tags": [
+            "openai",
+            "codex",
+            "coding-agents",
+            "qa"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-01"
+        },
+        {
+          "id": "claude-projects-coordinator-team-enterprise-dec01",
+          "category": "ai-foundations",
+          "title": "Anthropic brings redesigned Claude projects, with a coordinator chat that runs parallel threads, to Team and Enterprise plans",
+          "source": "Anthropic",
+          "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+          "summary": "Each new Claude project now has a main coordinator chat that sorts requests into separate threads and runs them in parallel, with the project's instructions and memory carried into each one. The redesigned projects are in beta on Team and Enterprise plans across web, desktop and mobile, and existing projects keep working as classic projects. Teams that juggle research, docs and code for a launch can keep it in one place instead of a pile of separate chats.",
+          "tags": [
+            "anthropic",
+            "claude",
+            "projects",
+            "workflow"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-11-30"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "headline": "Monday Signal Brief",
