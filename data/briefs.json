@@ -1,6 +1,115 @@
 {
-  "updatedAt": "2026-12-02T08:00:00-06:00",
+  "updatedAt": "2026-12-03T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-12-03",
+      "headline": "Thursday Signal Brief",
+      "lead": "OpenAI pushed its dots agents to ChatGPT Plus worldwide and into the UK and Europe, with Tesco, John Lewis, M&S and JD Sports signed on as launch partners. The same week, Coupang and Naver started shutting outside shopping agents out while Gmarket, Olive Young and Musinsa opened up to dots. The pattern is a fork: retailers now have to decide whether agents are a channel to court or traffic to block.",
+      "items": [
+        {
+          "id": "openai-dots-plus-worldwide-uk-eea-dec03",
+          "category": "agentic-commerce",
+          "title": "OpenAI brings dots to ChatGPT Plus worldwide and expands them to the UK, EEA and Switzerland",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "summary": "OpenAI says dots, its proactive assistants that take on ongoing tasks, are now available globally on Plus, Pro, Business Standard and Business Premium plans and enabled by default on Enterprise. Its own examples include watching for a price drop on something you already bought, checking the store's price-match policy and starting a refund request once the shopper approves. Expect more price-match, refund and back-in-stock requests to arrive from agents, so make those policies clear and easy to find on your site.",
+          "tags": [
+            "openai",
+            "chatgpt",
+            "dots",
+            "shopping-agents",
+            "price-match"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "id": "dots-uk-retail-launch-partners-dec03",
+          "category": "agentic-commerce",
+          "title": "Tesco, John Lewis, M&S and JD Sports sign on as UK launch partners for OpenAI's dots",
+          "source": "Retail Bulletin",
+          "url": "https://www.theretailbulletin.com/general-merchandise/tesco-john-lewis-and-ms-sign-up-as-launch-partners-for-openais-dots-in-the-uk-02-12-2026/",
+          "summary": "Tesco, John Lewis and M&S are launch partners for dots in the UK, alongside JD Sports, MoneySuperMarket, Checkatrade and OpenTable. OpenAI's pitched uses include building a Christmas dinner basket to a budget and finding John Lewis gifts under £80 including delivery. Agents are being asked for answers that combine price, delivery cost and fit, so keep those details complete and current in your product data.",
+          "tags": [
+            "openai",
+            "dots",
+            "tesco",
+            "john-lewis",
+            "marks-and-spencer",
+            "jd-sports"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "id": "coupang-naver-block-agents-gmarket-dots-dec03",
+          "category": "agentic-commerce",
+          "title": "Coupang and Naver move to block outside AI shopping agents as Gmarket, Olive Young and Musinsa partner with dots",
+          "source": "ChosunBiz",
+          "url": "https://www.chosun.com/english/industry-en/2026/12/03/ZYWPYY7QRFHRZFAWWN74JJTYKQ/",
+          "summary": "Coupang's revised policy, effective December 4, bans bots, crawlers and AI agents without its prior written approval, and Naver blocked logins through the agent app Pickle on December 2. Eight Korean companies, including Gmarket, Olive Young, Musinsa and Kurly, instead partnered with OpenAI's dots for product recommendations, stock checks and delivery details. Every retailer will need an explicit agent policy: which agents get in, what they can do, and how you tell them apart from abuse.",
+          "tags": [
+            "coupang",
+            "naver",
+            "gmarket",
+            "openai",
+            "dots",
+            "agent-access"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "id": "salesforce-openai-chatgptforce-dec03",
+          "category": "marketing-automation",
+          "title": "Salesforce and OpenAI launch ChatGPTforce, putting Salesforce data and actions inside ChatGPT",
+          "source": "Salesforce",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+          "summary": "An updated Salesforce plugin for ChatGPT, built on Salesforce's new MCP server, lets teams review pipeline, prep for meetings, build a campaign or update records by voice, with existing Salesforce permissions and approvals applied. OpenAI's dots can keep working on that Salesforce context around the clock, flagging important customer conversations and deal changes. Brands on Salesforce should decide now which marketing and service actions they are comfortable letting an assistant take, and lock permissions to match.",
+          "tags": [
+            "salesforce",
+            "openai",
+            "chatgpt",
+            "mcp",
+            "crm"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "id": "adobe-creative-studio-ai-modules-dec03",
+          "category": "marketing-automation",
+          "title": "Adobe groups Creative Studio's AI ad tools into creation, decisioning and intelligence modules",
+          "source": "PPC Land",
+          "url": "https://ppc.land/adobes-creative-studio-gets-3-ai-modules-to-make-target-and-measure-ads/",
+          "summary": "Adobe announced AI capabilities in Creative Studio that generate display ad variants, attach them to targeting rules and report on how individual creative elements perform mid-campaign. PPC Land notes many of the features have rolled out since July and several are still in beta, with no pricing or market list. It is useful for teams running high display volume, but treat it as a packaging of existing tools rather than a new launch.",
+          "tags": [
+            "adobe",
+            "display-ads",
+            "creative",
+            "ai-ads"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "id": "google-gemini-4-live-dec03",
+          "category": "ai-foundations",
+          "title": "Google releases Gemini 4 Live and Gemini 4 Live Translate with 3x faster voice responses and 70+ languages",
+          "source": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "summary": "Google says Gemini 4 Live cuts time to first audio by more than 3x versus Gemini 3.8 Live, and Gemini 4 Live Translate handles live speech translation in more than 70 languages. Developers get 2,000+ preset voices and custom voice replication in Google AI Studio, and the models are rolling out to the Gemini app, Search, Translate and Meet. Faster voice makes voice shopping and phone support agents more practical, and translation lowers the bar for serving non-English customers.",
+          "tags": [
+            "google",
+            "gemini",
+            "voice-ai",
+            "translation"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-02"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "headline": "Wednesday Signal Brief",
