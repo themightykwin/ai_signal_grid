@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-03T08:00:00-06:00",
+  "updatedAt": "2026-12-04T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-12-04",
+      "headline": "Friday Signal Brief",
+      "lead": "The Cyber Week scorecards split in two. Salesforce says AI influenced $77.5B of a record $352B in global sales and that retailers running their own shopper agents grew 69% faster, while Adyen, Accertify and Forter told CNBC that purchases actually completed by agents were well under 1% of transactions. The pattern: AI is already steering discovery and comparison, but the checkout still mostly happens on the retailer's own site, which is where the measurement and product-data work needs to go now.",
+      "items": [
+        {
+          "id": "salesforce-cyber-week-ai-77b-dec04",
+          "category": "agentic-commerce",
+          "title": "Salesforce: AI influenced $77.5B of a record $352B Cyber Week, and retailers with shopper agents grew 69% faster",
+          "source": "Salesforce",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+          "summary": "Salesforce says one in five shoppers started Cyber Week inside an AI tool and 31% tried a personal agent such as Meta Muse or OpenAI dots. One in three retailers now run an AI shopper agent on their site; those brands grew sales 69% faster than competitors without one, and shoppers who used a brand's agent spent 54% more. If your site search and order-status answers are still static, an on-site agent is now the clearest lever with numbers behind it.",
+          "tags": [
+            "salesforce",
+            "cyber-week",
+            "shopper-agents",
+            "agentforce",
+            "holiday-2026"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "id": "cnbc-agent-purchases-under-1pct-dec04",
+          "category": "agentic-commerce",
+          "title": "CNBC: agent-placed purchases stayed under 1% of Black Friday transactions despite surging AI traffic",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+          "summary": "Adyen said less than 0.5% of transactions it processed from Black Friday through Cyber Monday were agentic, and Accertify said 55% of its merchants saw agent purchases but in well under 1% of orders. Forter counted 203 times as many agent orders as last year, still a sliver of the total. Shoppers are using agents to find deals far more than to buy, so treat AI as a discovery and comparison channel and make sure your prices, stock and shipping details read cleanly to it.",
+          "tags": [
+            "cnbc",
+            "adyen",
+            "accertify",
+            "forter",
+            "agent-checkout"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "id": "niq-similarweb-agentic-measurement-launch-dec04",
+          "category": "ai-merchandising",
+          "title": "NIQ and Similarweb launch Agentic Commerce Measurement linking AI recommendations to online sales",
+          "source": "NIQ",
+          "url": "https://investors.nielseniq.com/news/news-details/2026/NIQ-and-Similarweb-Launch-Agentic-Commerce-Measurement-Connecting-AI-Product-Recommendations-with-Online-Sales-Insights/default.aspx",
+          "summary": "The US product shows brands which products AI tools recommend, how they rank against their category, and how those recommendations relate to product-page traffic and measured online sales. It also scores how complete and readable product content is for agents and prioritizes fixes. NIQ says 51% of US consumers now use AI tools to inform shopping, so brands should start tracking AI shelf visibility alongside search rank.",
+          "tags": [
+            "niq",
+            "similarweb",
+            "measurement",
+            "geo",
+            "ai-visibility"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "id": "amex-chatgpt-wallet-plus-dec04",
+          "category": "agentic-commerce",
+          "title": "ChatGPT Wallet rolls out to more Amex card members as it reaches US ChatGPT Plus users with dots",
+          "source": "American Express",
+          "url": "https://www.americanexpress.com/en-us/newsroom/technology-innovation/chatgpt-wallet-expands-to-more-amex-card-members/",
+          "summary": "Eligible US Plus subscribers with dots can now pay with an Amex card through ChatGPT Wallet, after it launched for Pro users on Nov. 13. The agent prepares the cart and the card member approves each purchase before checkout, with tokenized credentials and Amex risk checks. More approved agent payments will reach ordinary checkout pages, so confirm your fraud rules are not declining tokenized agent orders by default.",
+          "tags": [
+            "american-express",
+            "openai",
+            "chatgpt-wallet",
+            "agent-payments",
+            "tokenization"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-02"
+        },
+        {
+          "id": "prisjakt-chatgpt-app-mcp-dec04",
+          "category": "agentic-commerce",
+          "title": "Prisjakt launches a ChatGPT app for price comparison across 18M products, powered by its MCP server",
+          "source": "Prisjakt",
+          "url": "https://corporate.prisjakt.nu/prisjakt-launches-ai-powered-product-search-in-chatgpt/",
+          "summary": "The Nordic price-comparison site now lets ChatGPT users in Sweden search products, see real-time prices from multiple retailers and spot deals against price history, then finish the purchase at the retailer. It runs on Prisjakt's own MCP server covering 18M+ products from 12,800+ retailers, with more markets planned. Comparison engines are becoming the data layer agents read, so the price and stock you send them matters more than before.",
+          "tags": [
+            "prisjakt",
+            "chatgpt",
+            "mcp",
+            "price-comparison",
+            "product-feeds"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "id": "threedium-project-myla-3d-agents-dec04",
+          "category": "ai-merchandising",
+          "title": "Threedium's Project MYLA puts configurable 3D products inside AI shopping agents",
+          "source": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/threedium-unveils-project-myla-to-bring-products-to-life-inside-ai-shopping-agents-302955928.html",
+          "summary": "Threedium says MYLA lets brands show live 3D products inside chatbots and agents, where shoppers can change colors, materials and finishes by voice and buy within the conversation. Each option maps to a bill of materials so only producible configurations are offered. Beta activations are rolling out through AWS Marketplace and Salesforce Commerce Cloud; worth watching if your products rely on visuals that a text answer flattens.",
+          "tags": [
+            "threedium",
+            "3d",
+            "product-visualization",
+            "shopping-agents",
+            "salesforce-commerce-cloud"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-03"
+        },
+        {
+          "id": "emergent-google-ads-agent-dec04",
+          "category": "marketing-automation",
+          "title": "Emergent and Google launch an Ads Agent that builds and runs Google Ads for sites built on Emergent",
+          "source": "Business Wire",
+          "url": "https://www.businesswire.com/news/home/20261203546699/en/Emergent-and-Google-Bring-AI-Run-Ad-Campaigns-to-the-Businesses-Built-on-Emergent",
+          "summary": "The agent creates, launches and optimizes Google Ads campaigns for live Emergent sites on a custom domain, and the owner approves the plan, assets and budget before anything runs. It tracks outcomes like bookings, inquiries or signups and can pause weak ads; eligible first-time advertisers get a $500 credit after spending $500. Expect more small competitors entering paid search through site builders with an agent running the account.",
+          "tags": [
+            "emergent",
+            "google-ads",
+            "ad-agents",
+            "smb",
+            "paid-search"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "headline": "Thursday Signal Brief",
