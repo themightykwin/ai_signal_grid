@@ -1,6 +1,143 @@
 {
-  "updatedAt": "2026-12-04T08:00:00-06:00",
+  "updatedAt": "2026-12-07T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-12-07",
+      "headline": "Monday Signal Brief",
+      "lead": "With the Cyber Week numbers in, the platforms spent the weekend tightening the data and the defaults that agents and AI surfaces run on. Shopify now hands AI agents shipping prices and delivery dates, Google Merchant Center will write your shipping policy, and Amazon switched on an AI assistant inside US Brand Stores without asking. The pattern: the machines answering shoppers are getting more of your operational data, and more of the decisions about how it's presented, so whatever you haven't configured gets configured for you.",
+      "items": [
+        {
+          "id": "shopify-catalog-shipping-delivery-dec07",
+          "category": "agentic-commerce",
+          "title": "Shopify's Catalog API now gives AI agents shipping prices and estimated delivery dates",
+          "source": "Shopify Developer Changelog",
+          "url": "https://shopify.dev/changelog/posts/catalog-api-returns-shipping-prices-and-delivery",
+          "summary": "As of December 4, Catalog API search and product lookups return a fulfillment field per physical variant with up to two shipping options, such as the cheapest and fastest, plus free-shipping thresholds and delivery windows. Delivery dates only appear when the agent passes a postal code and the merchant has predicted delivery dates turned on, and a missing field reads as unknown cost, not free. If agents compare you on landed cost and arrival date, check that your shipping rates and delivery date settings are clean before the next promo.",
+          "tags": [
+            "shopify",
+            "catalog-api",
+            "shipping",
+            "ucp",
+            "ai-agents"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "id": "amazon-brand-store-genai-assistant-dec07",
+          "category": "ai-merchandising",
+          "title": "Amazon switches on a GenAI shopping assistant in US Brand Stores by default, including a \"Cheaper options\" button",
+          "source": "PALAI Media",
+          "url": "https://www.palai.media/en/news/amazon-enables-genai-assistant-in-brand-stores",
+          "summary": "Amazon's GenAI Brand Shopping Assistant now appears on US Brand Store landing pages for signed-in mobile shoppers, with preset prompts like Compare options, Cheaper options and Why consider this brand. Brands can't turn it off in Store Builder; it takes an account manager or a Seller or Vendor Central ticket. If you send Sponsored Brands traffic to your store, watch AOV and ROAS on that traffic and decide whether the assistant helps or trades shoppers down.",
+          "tags": [
+            "amazon",
+            "brand-stores",
+            "sponsored-brands",
+            "ai-assistant"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "id": "google-merchant-center-ai-shipping-policy-dec07",
+          "category": "ai-merchandising",
+          "title": "Google Merchant Center adds an AI tool that writes your shipping policy",
+          "source": "PPC News Feed",
+          "url": "https://ppcnewsfeed.com/ppc-news/2026-12/ai-helps-gmc-generate-shipping-policies/",
+          "summary": "Merchants can answer a few questions and let Merchant Center generate a shipping policy based on their site and products, starting with one country and expanding later, or upload their own. A preview shows how the policy appears with listings on Google Shopping. It's a quick fix for missing-policy warnings, but read what it writes against your real rates before you publish it.",
+          "tags": [
+            "google",
+            "merchant-center",
+            "shipping-policy",
+            "google-shopping"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "id": "google-ai-mode-shopping-ad-descriptions-dec07",
+          "category": "marketing-automation",
+          "title": "Google tests product description lines on Shopping ads at the bottom of AI Mode answers",
+          "source": "PPC Land",
+          "url": "https://ppc.land/google-tests-product-descriptions-on-shopping-ads-at-the-bottom-of-ai-mode/",
+          "summary": "Search Engine Watch spotted short feature lines under some sponsored product cards in AI Mode on December 1, where those cards previously showed only basic details. Google hasn't said how widely the test runs or whether its own AI writes the text. Shopping advertisers should check what AI Mode shows for their top products and make sure feed titles and descriptions say what they'd want quoted.",
+          "tags": [
+            "google",
+            "ai-mode",
+            "shopping-ads",
+            "product-feeds"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "id": "videowise-meta-live-video-ads-dec07",
+          "category": "marketing-automation",
+          "title": "Videowise partners with Meta so brands can run live shopping shows as Facebook Live Video Ads",
+          "source": "MarTech Cube (BusinessWire)",
+          "url": "https://www.martechcube.com/videowise-and-meta-partner-to-help-brands-run-live-shopping-streams-as-ads/",
+          "summary": "Brands on Videowise can schedule a live show, simulcast it to their own store and Facebook, and promote it as a Live Video Ad that runs only while the show is live, with Instagram coming soon. Eligible US Shopify brands can let Facebook viewers check out inside the stream, and AI Moments clips each product moment for reuse on product pages. Live shopping's limit has been reach; this gives you paid reach for the length of a launch or demo.",
+          "tags": [
+            "meta",
+            "videowise",
+            "live-shopping",
+            "live-video-ads",
+            "shopify"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "id": "meta-long-memory-search-ads-dec07",
+          "category": "ai-foundations",
+          "title": "Meta's Long Memory Search uses RAG-style retrieval over long engagement history, lifting ad conversion rate 1.2%",
+          "source": "Engineering at Meta",
+          "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+          "summary": "Instead of keeping only a person's last N events, Meta now indexes long engagement history and retrieves the relevant slice for ads recommendations, the way LLMs use retrieval. Meta reports a 1% click-through lift on Facebook Feed and Reels and a 1.2% conversion lift, at 5-10x better compute efficiency than scaling history linearly. Seasonal and repeat-purchase patterns now carry more weight, which favors broad targeting and consistent year-round signals over narrow audiences.",
+          "tags": [
+            "meta",
+            "ads-ranking",
+            "machine-learning",
+            "conversion-rate"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-04"
+        },
+        {
+          "id": "aci-2027-payments-outlook-agents-dec07",
+          "category": "agentic-commerce",
+          "title": "ACI Worldwide predicts AI agents will complete purchases for at least 25% of online shoppers by end of 2027",
+          "source": "ACI Worldwide via Stockhouse",
+          "url": "https://stockhouse.com/news/press-releases/2026/12/07/aci-s-philip-bruno-1-in-4-online-shoppers-will-use-ai-agents-to-check-out-by-the",
+          "summary": "ACI's 2027 Payments Outlook says one in four online shoppers will let agents complete at least some purchases by the end of next year, and that accountability will matter more than convenience as agents buy. It's a forecast, not a measurement, and it lands days after payment firms said agent-placed orders were under 1% of Black Friday transactions. Plan for agent orders as a real channel in 2027 and make sure your fraud and dispute rules can tell an approved agent from a bad bot.",
+          "tags": [
+            "aci-worldwide",
+            "payments",
+            "agentic-commerce",
+            "forecast"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "id": "salesforce-agent-identity-memory-dec07",
+          "category": "ai-foundations",
+          "title": "Salesforce launches Agent Identity and Agent Memory to give AI agents scoped access and a shared business context",
+          "source": "Salesforce",
+          "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+          "summary": "Agent Identity gives each AI agent its own identity with scoped access defining what it can do for an employee, and Agent Memory lets agents build on what humans and other agents have learned. Salesforce says enterprises expect their agent count to grow 67% in two years while half of today's agents run in silos. For commerce teams running service, merchandising and marketing agents side by side, permissions and shared memory are the plumbing to sort out before adding more agents.",
+          "tags": [
+            "salesforce",
+            "agentforce",
+            "agent-identity",
+            "ai-agents"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-03"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "headline": "Friday Signal Brief",
