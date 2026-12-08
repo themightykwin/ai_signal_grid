@@ -1,6 +1,108 @@
 {
-  "updatedAt": "2026-12-07T08:00:00-06:00",
+  "updatedAt": "2026-12-08T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-12-08",
+      "headline": "Tuesday Signal Brief",
+      "lead": "The early returns on AI shopping are getting specific. Walmart says shoppers who arrive through AI agents convert better because they show up already decided, and Google just opened its AI answers to the exact and phrase match keywords advertisers use to control spend. The pattern: the comparison and the decision are moving upstream into AI surfaces, so the price, product data and ad coverage that feed those surfaces now decide who gets the sale. Not everyone is on board, as Etsy's seller exodus and a sober payments-industry report show.",
+      "items": [
+        {
+          "id": "walmart-ai-shoppers-convert-dec08",
+          "category": "agentic-commerce",
+          "title": "Walmart says shoppers arriving through AI agents convert at higher rates because they've already decided",
+          "source": "PYMNTS",
+          "url": "https://www.pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share/",
+          "summary": "Walmart chief growth officer Seth Dallaire told the UBS Global Technology and AI Conference that traffic from AI agents converts better than Walmart's historical traffic, because shoppers do their research and comparison inside the assistant before they arrive. He did not give a number, and said the same pattern shows up with Walmart's own assistant, Sparky. If AI-referred visitors land ready to buy, the decision happens before your site, so the product data, price and fulfillment details the agents read matter as much as the PDP.",
+          "tags": [
+            "walmart",
+            "ai-agents",
+            "conversion",
+            "sparky"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "id": "google-exact-phrase-ai-answers-dec08",
+          "category": "marketing-automation",
+          "title": "Google lets exact and phrase match Search ads show inside AI Overviews and AI Mode on commercial queries",
+          "source": "PPC Land",
+          "url": "https://ppc.land/google-lets-exact-and-phrase-match-ads-into-its-ai-answers/",
+          "summary": "Google confirmed on December 4 that ads from exact and phrase match keywords can now appear in AI Overviews and AI Mode when the search shows direct commercial intent, such as \"pool vacuum cleaners.\" Longer exploratory questions stay open only to broad match, AI Max, Shopping and Performance Max, and reports still don't show which ads ran inside AI answers. Tightly managed Search accounts now get some AI placement without switching to broad match, but you can't yet measure it separately.",
+          "tags": [
+            "google-ads",
+            "ai-mode",
+            "ai-overviews",
+            "match-types"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-06"
+        },
+        {
+          "id": "gmc-unified-pricing-view-dec08",
+          "category": "ai-merchandising",
+          "title": "Google Merchant Center adds a Unified Pricing View showing how sale prices, promotions and price changes drive clicks",
+          "source": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-merchant-center-unified-pricing-view-42706.html",
+          "summary": "Merchant Center now has a scorecard under Analytics > Pricing called \"How prices affect clicks to your online store,\" which pulls sale price, promotion and price-change performance into one view. Before this, sale price suggestions sat under Pricing and sale price reporting sat under Promotions. It's a quick way to see whether your discounts are actually earning clicks across organic and paid Google surfaces before you plan January promos.",
+          "tags": [
+            "google-merchant-center",
+            "pricing",
+            "promotions"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "id": "payments-association-agentic-report-dec08",
+          "category": "agentic-commerce",
+          "title": "The Payments Association's State of Agentic Commerce report finds little public evidence of agents paying on their own",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/uk/2026/12/08/payments-association-agentic-commerce-report-2026",
+          "summary": "The UK trade body says the industry's priority is infrastructure, commercial terms and governance, since there is no consistent transaction-level reporting to separate real adoption from experiments. It cites a Global Payments survey of 8,027 consumers in which 74% of those open to AI shopping would let an agent compare prices, but only 21% would let one complete a purchase on its own. It names authentication, liability, merchant acceptance, consumer trust and interoperability as the open barriers.",
+          "tags": [
+            "payments",
+            "agentic-commerce",
+            "research",
+            "liability"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "id": "etsy-sellers-close-ai-terms-dec08",
+          "category": "ai-foundations",
+          "title": "Etsy sellers shut shops ahead of Christmas to protest AI training terms that take effect December 16",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/ai-platforms-assistants/etsy-sellers-are-shutting-shops-ahead-of-christmas-to-protest-new-ai-training-rules",
+          "summary": "Etsy's updated terms let the marketplace and third-party partners train AI models on content uploaded to the site, starting December 16. Some independent sellers are closing storefronts in peak season in protest, and Etsy has softened the language to say seller data will be used to improve search, listing promotion and fraud detection. Brands selling on marketplaces should read the AI clauses in their seller terms, because their photos and copy may be training data by default.",
+          "tags": [
+            "etsy",
+            "marketplaces",
+            "ai-training",
+            "seller-terms"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-07"
+        },
+        {
+          "id": "openai-dots-seoul-popup-dec08",
+          "category": "agentic-commerce",
+          "title": "OpenAI will open its first pop-up store, in Seoul, to show off its dots agent",
+          "source": "Yonhap News Agency",
+          "url": "https://en.yna.co.kr/view/AEN20261207004300320",
+          "summary": "OpenAI said it will run a four-day pop-up in South Korea starting December 17 where visitors can try dots, its always-on ChatGPT agent, on everyday tasks like planning workouts and finding gear for a new hobby. OpenAI has already integrated dots with eight Korean companies, including Musinsa and Gmarket. It's a sign OpenAI is marketing its agent as a consumer shopping habit, not just a feature.",
+          "tags": [
+            "openai",
+            "dots",
+            "south-korea",
+            "ai-agents"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-07"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "headline": "Monday Signal Brief",
