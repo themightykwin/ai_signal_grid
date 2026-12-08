@@ -27,6 +27,7 @@ Recommended categories:
 - `ai-merchandising`
 - `marketing-automation`
 - `ai-foundations`
+- `commerce-trends`
 
 Recommended significance levels: `high`, `medium`, `low`.
 
