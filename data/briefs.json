@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-08T08:00:00-06:00",
+  "updatedAt": "2026-12-09T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-12-09",
+      "headline": "Wednesday Signal Brief",
+      "lead": "Holiday season is exposing which numbers ecommerce teams can actually trust. Shopify now counts the visits its browser tracking missed, which will push conversion rates down in some marketing reports, and Lululemon told investors its ecommerce came in below plan over Thanksgiving. Amazon is tightening returns on seller-fulfilled orders right as gift returns start, and it is pushing Same-Day grocery into more than 3,000 US cities. On the AI side, the theme is visibility: retailers still can't see what shopping agents do on their sites.",
+      "items": [
+        {
+          "id": "shopify-untracked-sessions-dec09",
+          "category": "commerce-trends",
+          "title": "Shopify Analytics can now count sessions that browser tracking misses, and some reports will show lower conversion rates",
+          "source": "Shopify Changelog",
+          "url": "https://changelog.shopify.com/posts/analytics-can-now-count-sessions-that-browser-tracking-misses",
+          "summary": "Starting December 8, a new \"Session browser activity\" filter splits sessions into Detected and Not detected, the latter covering visits where an ad blocker, privacy setting or slow load stopped browser tracking, with data back to September 21. Default reports, Live View and Sidekick still show Detected sessions only, but referring-channel and UTM campaign performance reports now include all sessions, so they can show more sessions and lower conversion rates. Before you compare December channel or campaign conversion to prior periods, set the same filter on both sides so a reporting change doesn't look like a performance drop.",
+          "tags": [
+            "shopify",
+            "analytics",
+            "conversion-rate",
+            "attribution"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "id": "amazon-fbm-prepaid-return-labels-dec09",
+          "category": "commerce-trends",
+          "title": "Amazon will require prepaid return labels on US seller-fulfilled returns starting December 18",
+          "source": "EcomWatch",
+          "url": "https://ecomwatch.com/news/amazon-seller-return-policy-prepaid-labels-december-18/",
+          "summary": "From December 18, address-only return labels stop counting for standard seller-fulfilled returns in the US, and sellers get seven calendar days to upload a prepaid label or refund without a return. If they do neither, Amazon may issue a returnless refund and charge it to the seller's account; heavy and bulky items are temporarily exempt and FBA orders aren't affected. FBM sellers who approve returns by hand should switch on auto-authorization or line up a label workflow before holiday gift returns peak.",
+          "tags": [
+            "amazon",
+            "returns",
+            "fbm",
+            "holiday"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "id": "lululemon-q3-footwear-exit-dec09",
+          "category": "commerce-trends",
+          "title": "Lululemon exits footwear as Q3 revenue falls 9% and holiday ecommerce starts below plan",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+          "summary": "Lululemon's fiscal Q3 revenue fell 9% to $2.34 billion, with Americas comparable sales down 19%, and it cut full-year guidance to $10.26–$10.36 billion. New CEO Heidi O'Neill said the assortment got too broad and the brand failed to innovate fast enough, so it will stop selling footwear in the first half of 2027. The CFO said sales slowed over Thanksgiving weekend and ecommerce came in below expectations, a reminder that a record industry Cyber Week didn't lift every apparel brand.",
+          "tags": [
+            "lululemon",
+            "earnings",
+            "apparel",
+            "assortment"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "id": "amazon-same-day-grocery-3000-cities-dec09",
+          "category": "commerce-trends",
+          "title": "Amazon Same-Day fresh grocery delivery now reaches more than 3,000 US cities and towns",
+          "source": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-same-day-grocery-delivery-expansion",
+          "summary": "Amazon says fresh groceries with Same-Day Delivery now reach more than 3,000 US cities and towns, free for Prime members on orders over $25, with a dedicated Amazon Grocery storefront and Alexa for Shopping integration. Shoppers can put milk and produce in the same cart as a phone charger or a last-minute gift. For brands selling everyday consumables, that is more same-day trips into Amazon's cart and more pressure on your own delivery speed and subscription offers.",
+          "tags": [
+            "amazon",
+            "grocery",
+            "same-day-delivery",
+            "fulfillment"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "id": "tiktok-shop-december-gmv-sprint-dec09",
+          "category": "commerce-trends",
+          "title": "TikTok Shop moves its US December GMV Sprint to December 8 and adds a marketing cost dashboard",
+          "source": "Kolvant",
+          "url": "https://kolvant.com/news/tiktok-shop-news-dec-9-2026/",
+          "summary": "TikTok Shop's December GMV Sprint for invited US sellers now runs December 8–31, with the baseline measured from October 19 to November 11 and Startup-tier winner slots cut from 130 to 100, each worth up to $1,500 in ad credit. A new Marketing landing page in Seller Center puts referral fees, ad spend, affiliate commissions and promotion costs next to GMV and net sales, by channel or by product. Invited sellers should register now, and every seller should use the new page to find products where fees and commissions are eating the margin.",
+          "tags": [
+            "tiktok-shop",
+            "marketplaces",
+            "ad-credits",
+            "margin"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "id": "botify-agent-journeys-dec09",
+          "category": "agentic-commerce",
+          "title": "Botify launches Agent Journeys to replay how AI shopping agents move through a retailer's site and where they get stuck",
+          "source": "Botify",
+          "url": "https://www.botify.com/blog/botify-unveils-agent-journeys",
+          "summary": "Botify opened a waitlist for Agent Journeys, which replays sessions from personal AI assistants including Meta's Muse and Grok, from product search to attempted checkout, and recommends fixes. Botify says AI assistant visits to the typical online retailer grew 275% year over year, while a Visa Acceptance Solutions and PYMNTS Intelligence survey found only 23% of merchants can tell which visits and purchases came from AI. Whatever tool you use, the first step is the same: separate agent traffic in your logs and analytics before you try to optimize for it.",
+          "tags": [
+            "botify",
+            "ai-agents",
+            "analytics",
+            "checkout"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "id": "paypal-checkout-acquisition-shift-dec09",
+          "category": "agentic-commerce",
+          "title": "PayPal says merchants have shifted from checkout conversion to customer acquisition, and AI agents could take checkout off the page",
+          "source": "PYMNTS",
+          "url": "https://www.pymnts.com/commerce/ecommerce/2026/paypal-says-checkout-may-stop-being-the-last-step-in-shopping/",
+          "summary": "PayPal's head of merchant, Mike Sutter, told PYMNTS that 18 to 24 months ago merchant conversations were about conversion, and now they are about attracting new customers. He described BNPL moving upstream into merchandising to influence what shoppers buy and how much they spend. As shopping agents handle more discovery and purchasing, the piece argues the advantage shifts to whoever controls trust, authorization and the customer relationship, so brands should treat payment partners as part of the acquisition stack, not just the last click.",
+          "tags": [
+            "paypal",
+            "payments",
+            "bnpl",
+            "checkout"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-08"
+        },
+        {
+          "id": "prisjakt-meta-muse-nordics-dec09",
+          "category": "agentic-commerce",
+          "title": "Prisjakt plugs its price comparison data into Meta's Muse agent as it launches in Sweden, Denmark and Finland",
+          "source": "Prisjakt",
+          "url": "https://corporate.prisjakt.nu/prisjakt-partners-with-metas-ai-agent-muse/",
+          "summary": "Muse users in the three Nordic markets can search and compare products through Prisjakt, which covers more than 19 million products from over 12,800 retailers with historical and real-time pricing. It comes days after Prisjakt launched a ChatGPT app, so the same comparison data now sits inside two competing agents. For retailers in those markets, your price feed into comparison engines is becoming your shelf inside AI assistants too.",
+          "tags": [
+            "prisjakt",
+            "meta",
+            "muse",
+            "price-comparison"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-08"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "headline": "Tuesday Signal Brief",
