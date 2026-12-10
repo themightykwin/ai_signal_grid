@@ -1,6 +1,140 @@
 {
-  "updatedAt": "2026-12-09T08:00:00-06:00",
+  "updatedAt": "2026-12-10T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-12-10",
+      "headline": "Thursday Signal Brief",
+      "lead": "Today's pattern is resilience: the stores holding up are the ones that don't depend on a single moment or a single system. Chewy now gets 84.7% of its sales from Autoship customers, while Woolworths had to cancel online orders and go to pen and paper after a cyber incident took its digital systems offline. Holiday gift prices are up sharply, TikTok Shop is heading to Canada, and Shopify Flow can now ask AI to read order notes and reviews. On the agent side, Meta's Muse is signing up Korea's big marketplaces as catalog partners.",
+      "items": [
+        {
+          "id": "chewy-q3-autoship-dec10",
+          "category": "commerce-trends",
+          "title": "Chewy's Q3 sales rise 8.3% to $3.38 billion, with Autoship customers now 84.7% of net sales",
+          "source": "Chewy Investor Relations",
+          "url": "https://investor.chewy.com/news-and-events/news/news-details/2026/Chewy-Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+          "summary": "Chewy reported fiscal Q3 net sales of $3.38 billion, up 8.3% year over year, with adjusted EBITDA margin up 100 basis points to 6.8%, both above the top of its guidance. Autoship customer sales grew 9.4% to $2.86 billion and now make up 84.7% of net sales, while active customers rose 3.5% to 21.9 million. For brands selling anything people reorder, it's a clear case that subscription and replenishment programs are what carry growth when new-customer acquisition gets expensive.",
+          "tags": [
+            "earnings",
+            "subscriptions",
+            "retention",
+            "pet"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "id": "woolworths-cyber-offline-dec10",
+          "category": "commerce-trends",
+          "title": "Woolworths pulls its digital systems offline after a further cyber incident, cancelling online grocery orders",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044",
+          "summary": "Australia's largest supermarket chain took its digital systems offline to contain \"a further cyber incident,\" nearly a week after disclosing a hack that exposed 14 million records. An internal message seen by the ABC said it was cancelling previously placed grocery orders, ruling out next-day fulfilment, moving online-shopping staff to other departments and doing some stock checks with pen and paper. Months earlier it had told investors it regularly tested its cyber plans. Ecommerce teams should know what their manual fallback is for orders, inventory and customer messaging if the store or back office goes down in peak season.",
+          "tags": [
+            "cybersecurity",
+            "operations",
+            "grocery",
+            "peak-season"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "id": "tiktok-shop-canada-dec10",
+          "category": "commerce-trends",
+          "title": "TikTok Shop will launch in Canada in the first half of 2027",
+          "source": "CBC News",
+          "url": "https://www.cbc.ca/news/canada/tiktok-shop-canada-9.7453243",
+          "summary": "TikTok announced that TikTok Shop, live in the US since 2023, will be available across Canada in the first half of 2027, without giving an exact date. The Retail Council of Canada said it could help retailers reach new customers without big investments but will also bring more competition, including from international brands. US brands already on TikTok Shop with Canadian demand should start planning for cross-border fulfilment, pricing and creator partnerships there.",
+          "tags": [
+            "tiktok-shop",
+            "social-commerce",
+            "canada",
+            "marketplaces"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "id": "holiday-gift-prices-up-15-dec10",
+          "category": "commerce-trends",
+          "title": "Analysis finds popular holiday gift prices are up 15% from last year, more than four times inflation",
+          "source": "Groundwork Collaborative",
+          "url": "https://groundworkcollaborative.org/news/bah-humbug-prices-of-popular-gifts-and-festive-favorites-jump-over-15-this-year/",
+          "summary": "An analysis by Groundwork Collaborative and The Century Foundation, two progressive policy groups, finds prices on a basket of popular holiday gifts rose about 15% year over year, citing tariffs, energy and transport costs, and AI-driven demand for memory chips. Examples include an Xbox Series X up 25%, an 11-inch iPad up 34% and a Marvel Spider-Man figure up 70%. Expect more price comparison and trading down in the last weeks of the season, so make value, bundles and gift-ready price points easy to find.",
+          "tags": [
+            "pricing",
+            "tariffs",
+            "holiday",
+            "consumer-spending"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "id": "shopify-flow-evaluate-data-dec10",
+          "category": "marketing-automation",
+          "title": "Shopify Flow adds an Evaluate data task that asks AI to categorize, score or answer yes-or-no questions about workflow data",
+          "source": "Shopify Changelog",
+          "url": "https://changelog.shopify.com/posts/flow-new-evaluate-data-task",
+          "summary": "The new Evaluate data action lets a Flow workflow ask AI a question about free-form text, such as the sentiment of an order note or review, a weak product description or an abbreviated street address, then branch on the answer. It supports single answer, multiple answers, yes or no, and score, and returns a confidence value you can use to send uncertain results to manual review. It can't run inside a For each loop, is rate limited, and sends data to a third-party AI provider, so keep personal data out of the prompt.",
+          "tags": [
+            "shopify",
+            "shopify-flow",
+            "automation",
+            "ai"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-09"
+        },
+        {
+          "id": "google-ai-mode-sale-labels-dec10",
+          "category": "ai-merchandising",
+          "title": "Google shows percentage-off and sale labels on Shopping ads in AI Mode, and adds AI-made labels to some Shopping ad images",
+          "source": "Search Engine Watch",
+          "url": "https://searchenginewatch.com/google-brings-percentage-off-and-sale-labels-to-ai-mode-ads/",
+          "summary": "Shopping ads at the bottom of Google's AI Mode are now showing percentage-off and sale labels pulled from the retailer's own promotions, following earlier additions like multi-buy offers and store ratings. Separately, Search Engine Watch spotted an AI label on some Shopping ad images that says the ad was created and edited with AI. If you run Shopping ads, make sure sale prices and promotions are set correctly in Merchant Center so the discount actually shows in AI answers.",
+          "tags": [
+            "google-ads",
+            "ai-mode",
+            "shopping-ads",
+            "promotions"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "id": "meta-muse-korea-marketplaces-dec10",
+          "category": "agentic-commerce",
+          "title": "Gmarket, 11st, Musinsa and CJ OnStyle connect their catalogs to Meta's Muse shopping agent as it launches in Korea",
+          "source": "The Herald Business",
+          "url": "https://biz.heraldcorp.com/article/10965903",
+          "summary": "Meta's Muse agent has launched in South Korea with major ecommerce platforms signing on as connector partners that let it search and compare their inventory and guide shoppers to purchase. Musinsa told the Seoul Economic Daily it will make about 20,000 brands available through an MCP-based connector, starting with the Musinsa Store, while purchases still happen on its own sites. Meta says more than 25% of its weekly active users shop through Muse, so marketplaces are treating agents as a new acquisition channel rather than waiting to be scraped.",
+          "tags": [
+            "meta",
+            "muse",
+            "mcp",
+            "marketplaces"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "id": "giga-envoy-shopping-agent-dec10",
+          "category": "agentic-commerce",
+          "title": "Giga launches Envoy, a shopping agent retailers can add to their own app, site and iMessage with one line of code",
+          "source": "Giga",
+          "url": "https://giga.ai/news/envoy",
+          "summary": "Giga released Envoy in early access, an AI shopping agent that learns to operate a retailer's existing app and website rather than requiring a rebuild for AI. It uses the retailer's catalog, customer data and purchase history to handle requests like finding an outfit under a budget and can carry the shopper through checkout. It's a pitch to keep agent-led shopping, and the customer data it creates, on the retailer's own channels instead of third-party assistants.",
+          "tags": [
+            "shopping-agents",
+            "onsite-search",
+            "personalization"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-09"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "headline": "Wednesday Signal Brief",
