@@ -1,6 +1,143 @@
 {
-  "updatedAt": "2026-12-10T08:00:00-06:00",
+  "updatedAt": "2026-12-11T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-12-11",
+      "headline": "Friday Signal Brief",
+      "lead": "Checkout keeps moving off the product page. Google made YouTube ads directly buyable, and ChatGPT now prints and ships gifts from images people make in the chat. The broader market looks steady but careful: November retail sales grew modestly, Costco posted record Cyber Week online sales, and shoppers put a record amount on buy now, pay later.",
+      "items": [
+        {
+          "id": "youtube-ads-ucp-checkout-dec11",
+          "category": "agentic-commerce",
+          "title": "Google makes checkout inside YouTube ads generally available in the US on phones and TVs",
+          "source": "Google",
+          "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+          "summary": "Viewers can now buy advertised products with Google Pay without leaving YouTube, using checkout built on the Universal Commerce Protocol. It works in Demand Gen and Performance Max campaigns and pulls products from the merchant's Merchant Center feed, and Google is adding BigCommerce, Salesforce and Stripe integrations while Shopify extends direct checkout on Google to eligible US, Canadian and Australian merchants. If you run video ads, your feed's titles, images, variants and shipping data now act as the checkout page.",
+          "tags": [
+            "youtube",
+            "google",
+            "ucp",
+            "checkout",
+            "video-ads"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "id": "chatgpt-images-merch-fourthwall-dec11",
+          "category": "ai-merchandising",
+          "title": "ChatGPT lets US users order custom gifts printed with designs they make in ChatGPT Images",
+          "source": "OpenAI",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "summary": "OpenAI's December 10 release notes add a Shop button to new ChatGPT Images designs, letting users pick a product, preview it and check out with Fourthwall, which prints and ships the order. It's rolling out in the US only, and OpenAI says not every product type is supported yet. Print-on-demand and custom-gift sellers now have a competitor sitting right where shoppers come up with gift ideas.",
+          "tags": [
+            "chatgpt",
+            "openai",
+            "print-on-demand",
+            "custom-products",
+            "gifting"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "id": "nrf-retail-monitor-november-dec11",
+          "category": "commerce-trends",
+          "title": "CNBC/NRF Retail Monitor: November retail sales rose 3.4% year over year as record Thanksgiving weekend turnout lifted the month",
+          "source": "National Retail Federation",
+          "url": "https://nrf.com/media-center/press-releases/cnbc-nrf-retail-monitor-shows-sales-grew-again-in-november-as-thanksgiving-weekend-saw-record-turnout",
+          "summary": "Retail sales excluding autos and gas were $562.8 billion in November, up 0.19% from October and 3.4% from a year earlier, the 14th straight monthly gain. A record 219.7 million people shopped from Thanksgiving through Cyber Monday, and NRF says the average consumer still has more than half of their holiday shopping left. Electronics led with a 7.57% gain, while furniture and home furnishings fell 2.73%, so there's still room for a late push with clear deadlines and promotions.",
+          "tags": [
+            "retail-sales",
+            "holiday",
+            "consumer-spending",
+            "nrf"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "id": "costco-q1-cyber-week-dec11",
+          "category": "commerce-trends",
+          "title": "Costco beats estimates, with record Cyber Week online sales up 23% and tariff refunds going into lower prices",
+          "source": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/costco-beats-quarterly-estimates-on-resilient-demand-5080447",
+          "summary": "Costco topped revenue and profit estimates for the quarter ended November 22, with quarterly revenue of $75.77 billion and Cyber Week online sales up 23% year over year, a record. It has received $489 million in tariff refunds, about 90% of what it expects, and is using them to cut prices, though this is the last quarter it expects refunds. Value-focused shoppers are still trading down, which keeps price pressure on brands that compete with warehouse clubs and private label.",
+          "tags": [
+            "earnings",
+            "costco",
+            "value-shopping",
+            "tariffs"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "id": "cyber-monday-bnpl-record-dec11",
+          "category": "commerce-trends",
+          "title": "Shoppers put a record $1.1 billion on buy now, pay later on Cyber Monday as card balances hit $1.29 trillion",
+          "source": "Fortune",
+          "url": "https://fortune.com/2026/12/10/buy-now-pay-later-cyber-monday-record-bnpl-spending/",
+          "summary": "Citing Adobe Analytics, Fortune reports Cyber Week online spending of $48.6 billion, up 9.9%, and a record $1.1 billion in Cyber Monday BNPL spending, up 6%. US credit card balances reached a record $1.29 trillion in the third quarter, per the New York Fed. Retailers are showing installment options on the product page and as the checkout default because they lift conversion and order value, so it's worth checking where your BNPL messaging shows up.",
+          "tags": [
+            "bnpl",
+            "payments",
+            "holiday",
+            "consumer-debt"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "id": "tiktok-shop-us-auto-cancel-dec11",
+          "category": "commerce-trends",
+          "title": "TikTok Shop now auto-cancels US orders not marked Ready to Ship within 5 days, down from 7",
+          "source": "Kolvant",
+          "url": "https://kolvant.com/news/tiktok-shop-news-dec-11-2026/",
+          "summary": "TikTok Shop shortened the US auto-cancellation window to 5 days from order creation and dropped the warning that let buyers choose to wait, according to Kolvant's read of TikTok Shop Seller University updates. A $1-per-package warehouse mismatch fee for TikTok Shipping is also planned for early 2027. Self-fulfilling and print-on-demand sellers with longer production times should check that orders get marked Ready to Ship within the 3-business-day target.",
+          "tags": [
+            "tiktok-shop",
+            "fulfillment",
+            "marketplaces",
+            "policy"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "id": "amazon-pt-2027-dec11",
+          "category": "commerce-trends",
+          "title": "Amazon will launch a Portuguese store, Amazon.pt, in 2027, and sellers can start preparing now",
+          "source": "About Amazon",
+          "url": "https://www.aboutamazon.eu/news/company-news/amazon-announces-plans-to-launch-amazon-pt-in-2027",
+          "summary": "Amazon announced Amazon.pt in Lisbon, and sellers already on Amazon.es can prepare listings for the new store from their existing Seller Central account. Portugal already has more than 180 Amazon Lockers and over 3,000 CTT collection points. Brands selling in Spain should get Portuguese listings ready for their best sellers before launch; no launch date or fees have been published.",
+          "tags": [
+            "amazon",
+            "marketplaces",
+            "europe",
+            "expansion"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-10"
+        },
+        {
+          "id": "nrf-trusted-agentic-commerce-dec11",
+          "category": "agentic-commerce",
+          "title": "NRF and PwC launch a Trusted Agentic Commerce Initiative to set retailer priorities on AI shopping agents",
+          "source": "National Retail Federation",
+          "url": "https://nrf.com/media-center/press-releases/nrf-launches-trusted-agentic-commerce-initiative-to-promote-responsible-innovation",
+          "summary": "The National Retail Federation and PwC US will gather retail executives to agree on shared priorities and recommendations for policy, regulation and standards on AI agents that shop for consumers. The focus areas are cybersecurity, liability, fraud prevention, customer experience and payments. No participating retailers or timeline were named, but the list is a handy checklist for any brand deciding whether to accept agent-placed orders.",
+          "tags": [
+            "nrf",
+            "policy",
+            "fraud",
+            "ai-agents"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-10"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "headline": "Thursday Signal Brief",
