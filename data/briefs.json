@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-11T08:00:00-06:00",
+  "updatedAt": "2026-12-14T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-12-14",
+      "headline": "Monday Signal Brief",
+      "lead": "Security is now a sales line. Woolworths has lost about $180 million in sales with its online store still dark, Korean retailers have exposed 11.8 million customer records, and Shopify is telling app builders to patch token validation before its January deadlines. On the other side of the same coin, verified agent identity let AI agents finish every checkout in a Cross River and Skyfire pilot, while Bain's $85 billion Cyber Weekend shows shoppers chasing the lowest price harder than ever.",
+      "items": [
+        {
+          "id": "woolworths-cyber-sales-hit-dec14",
+          "category": "commerce-trends",
+          "title": "Woolworths says its cyber attack has cost about $180 million in sales so far, with online shopping still down and no fix date",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898",
+          "summary": "Woolworths told the ASX that Australian food sales fell by about $140 million between December 8 and 13, part of roughly $180 million in lost sales since the attack, and its shares dropped 4.7% on Monday. Online grocery and Big W online shopping remain offline in peak season, with distribution centre and store disruptions too. For any retailer, this is the cost of the store going dark: test your incident plan, limit who can reach customer data, and know how you'd keep taking orders if a core system went down.",
+          "tags": [
+            "cybersecurity",
+            "retail",
+            "outage",
+            "australia"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "id": "bain-cyber-weekend-85b-dec14",
+          "category": "commerce-trends",
+          "title": "Bain: Black Friday through Cyber Monday sales hit a record of nearly $85 billion as value seeking goes mainstream",
+          "source": "Bain & Company",
+          "url": "https://www.bain.com/about/media-center/press-releases/2026/$85-billion-in-black-friday-cyber-monday-sales-show-that-value-seeking-has-gone-mainstream-this-holiday-seasonbain--company/",
+          "summary": "Bain's card data shows combined online and in-store sales from Black Friday through Cyber Monday reached nearly $85 billion, about 8.3% of its forecast $1 trillion holiday season. 61% of US consumers say the lowest price is their top holiday priority, including 54% of high-income households, and 90% planned to shop a major sales event versus 75% last year. Among shoppers using AI, nearly half use it to find deals and compare prices in grocery and apparel, so make your price and value easy for both people and agents to read.",
+          "tags": [
+            "holiday",
+            "consumer-spending",
+            "pricing",
+            "bain"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "id": "gofo-7lb-parcel-cap-dec14",
+          "category": "commerce-trends",
+          "title": "Gofo stops taking parcels over 7 pounds or 1,440 cubic inches on Gofo Parcel for the rest of peak season",
+          "source": "Supply Chain Dive",
+          "url": "https://www.supplychaindive.com/news/gofo-restricts-heavier-package-entry-amid-peak-season-volume-surge/877065/",
+          "summary": "Gofo is temporarily refusing rates and labels on Gofo Parcel for packages over seven pounds in actual or dimensional weight, or over 1,440 cubic inches, because heavy and bulky parcels were eating its last-mile capacity. It says every parcel already in its network will be delivered and told shippers to route affected parcels to other carriers. If you use Gofo through a shipping platform, check your rate rules now so oversized orders don't stall before the holiday cutoffs.",
+          "tags": [
+            "shipping",
+            "carriers",
+            "peak-season",
+            "logistics"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "id": "korea-retail-hacks-lotte-on-dec14",
+          "category": "commerce-trends",
+          "title": "Korean retailers have exposed about 11.8 million records in hacks this half, 7.14 million of them from Lotte On",
+          "source": "The Korea Herald",
+          "url": "https://www.koreaherald.com/article/10967830",
+          "summary": "A wave of cyberattacks on Korean ecommerce platforms, food companies, coffee chains and department stores exposed roughly 11.8 million records in the second half of the year. Lotte On disclosed that data on about 7.14 million members was exposed, including names, phone numbers, delivery addresses, refund bank accounts and order histories. Together with Woolworths, it's a reminder to audit which apps and staff can reach customer data and to keep only what you need.",
+          "tags": [
+            "cybersecurity",
+            "data-breach",
+            "marketplaces",
+            "korea"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-13"
+        },
+        {
+          "id": "tiktok-shop-live-events-aco-dec14",
+          "category": "commerce-trends",
+          "title": "TikTok Shop lets US hosts pre-load products into scheduled LIVE Events and brings Affiliate Cost Optimization to shop ads",
+          "source": "Kolvant",
+          "url": "https://kolvant.com/news/tiktok-shop-news-dec-14-2026/",
+          "summary": "US hosts with TikTok Shop permission can now attach Buy now and auction products to a scheduled LIVE Event, so shoppers see them on the event page when they register. Separately, Affiliate Cost Optimization in GMV Max Pro optimizes for GMV divided by ad plus affiliate cost, which gives lower-commission and in-house creatives a better shot. Schedule live shows a few days ahead with hero products on top, and judge GMV Max by combined ad and affiliate ROI.",
+          "tags": [
+            "tiktok-shop",
+            "live-shopping",
+            "ads",
+            "affiliates"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-13"
+        },
+        {
+          "id": "shopify-app-id-token-patch-dec14",
+          "category": "commerce-trends",
+          "title": "Shopify patches seven app libraries for an ID token validation flaw and restates its January 1 app security deadlines",
+          "source": "Shopify Developers",
+          "url": "https://shopify.dev/changelog/blog/app-security-updates-patch-your-id-token-validation",
+          "summary": "Shopify released patched versions of seven app libraries that didn't fully verify an ID token was issued for the expected app surface, and asks anyone using them to update and redeploy as soon as possible. Custom apps must now enable protected customer data access in the Dev Dashboard, and public apps that miss the January 1, 2027 requirements face delisting. If you run a custom or private app, ask your developer to confirm the library version and trim data access to what the app needs.",
+          "tags": [
+            "shopify",
+            "app-security",
+            "developers",
+            "deadlines"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "id": "cross-river-skyfire-kya-checkout-dec14",
+          "category": "agentic-commerce",
+          "title": "Cross River and Skyfire pilot: AI-agent checkouts succeeded 100% of the time with verified agent identity, versus 45% without",
+          "source": "The Paypers",
+          "url": "https://thepaypers.com/payments/news/cross-river-and-skyfire-report-100-percent-agent-checkout-success",
+          "summary": "During Black Friday, AI agents made live purchases for real consumers on Cross River-issued cards, with and without Skyfire's Know Your Agent tokens. With the tokens, every checkout submission succeeded and checkout ran five times faster; without them, only 45% succeeded. As agent traffic grows, checkout success may depend less on your page and more on whether your payment and fraud stack can recognize a trusted agent.",
+          "tags": [
+            "ai-agents",
+            "checkout",
+            "payments",
+            "identity"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-11"
+        },
+        {
+          "id": "cnbc-ai-holiday-discovery-dec14",
+          "category": "ai-merchandising",
+          "title": "CNBC: AI is turning holiday product searches into shopping missions, and may favor bigger retailers in discovery",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/13/ai-shopping-product-discovery-holiday-retail.html",
+          "summary": "Salesforce data cited by CNBC says 1 in 5 consumers started their Black Friday weekend shopping with AI, and those shoppers spent 27% more at checkout. Experts describe a shift from searching for specific products to describing a mission or a person, which can favor larger retailers with richer catalog data. Smaller brands should write product copy that answers who it's for and what occasion it fits, not just what it is.",
+          "tags": [
+            "ai-search",
+            "product-discovery",
+            "holiday",
+            "salesforce"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-13"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "headline": "Friday Signal Brief",
