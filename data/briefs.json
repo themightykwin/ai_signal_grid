@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-14T08:00:00-06:00",
+  "updatedAt": "2026-12-15T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-12-15",
+      "headline": "Tuesday Signal Brief",
+      "lead": "The cost of getting an order to the door is now a strategy question. Shipping costs are up about 15% this year and most businesses are raising free-shipping minimums, while Amazon has pushed 30-minute delivery to more than 300 US communities. At the same time, Google's new Gemini agent can watch any product for a deal and check out with Google Pay when the promo hits, so a sale price only works if a machine can see it. Lululemon's 19% drop in Americas comparable sales is a reminder that none of this saves a brand whose core product has stopped landing.",
+      "items": [
+        {
+          "id": "free-shipping-thresholds-rise-dec15",
+          "category": "commerce-trends",
+          "title": "Free shipping is getting harder to get: shipping costs are up about 15% this year and 52% of businesses raised their free-shipping minimum",
+          "source": "Marketplace",
+          "url": "https://www.marketplace.org/story/2026/12/15/why-is-free-shipping-harder-to-get-now",
+          "summary": "ShipStation Global data puts US shipping costs up about 15% in 2026, and AlixPartners says 52% of businesses raised the order minimum for free shipping, with many also dropping free returns. Michigan State's Jason Miller points to fuel, tariffs, labor and AI-related capital spending pushing trucking rates up. Check your free-shipping threshold against what you actually pay per order now, and set it a little above your average order value so it lifts basket size instead of eating margin.",
+          "tags": [
+            "shipping",
+            "free-shipping",
+            "margins",
+            "holiday"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "id": "google-gemini-agent-deals-checkout-dec14",
+          "category": "agentic-commerce",
+          "title": "Google relaunches its Gemini agent for free, and it can watch any product for a deal and check out with Google Pay",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+          "summary": "Google's redesigned Gemini agent, rolling out free in the US, Canada, Australia and South Korea, can shop, compare prices, call businesses and sign into sites from one ongoing conversation. Google says shoppers can have it monitor a product for deals and check out with Google Pay when a promo hits, with checkout on eligible products soon running on the Universal Commerce Protocol. If you run sales, make sure the sale price is in your product feed and structured data, not only behind a code an agent can't see.",
+          "tags": [
+            "google",
+            "gemini",
+            "ai-agents",
+            "google-pay",
+            "ucp"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "id": "amazon-now-300-communities-dec15",
+          "category": "commerce-trends",
+          "title": "Amazon's 30-minute delivery service, Amazon Now, reaches more than 300 US cities and towns in 18 states",
+          "source": "GeekWire",
+          "url": "https://www.geekwire.com/2026/amazons-30-minute-delivery-service-reaches-300-u-s-communities-in-race-against-walmart-and-doordash/",
+          "summary": "Amazon Now, which launched a year ago in parts of Seattle and Philadelphia, now delivers groceries, essentials, electronics, beauty and toys in about 30 minutes across major metros including Los Angeles, Chicago, Houston and Miami. It puts Amazon in a tighter race with Walmart's 30-minute store delivery and DoorDash, which agreed to buy Instacart. Smaller brands can't match that speed, so be specific about your own delivery dates and give shoppers a reason to wait, like personalization or a better product.",
+          "tags": [
+            "amazon",
+            "delivery",
+            "speed",
+            "walmart"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "id": "lululemon-americas-comps-footwear-exit-dec15",
+          "category": "commerce-trends",
+          "title": "Lululemon's Americas comparable sales fall 19% as it decides to stop selling shoes",
+          "source": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/15/lululemon-is-quitting-footwear-its-bigger-problem-is-a-19-comparable-sales-drop-in-the-americas/",
+          "summary": "Lululemon's third-quarter revenue fell 9% to $2.3 billion, with comparable sales down 13% overall and 19% in the Americas, while international revenue rose 8%. New CEO Heidi O'Neill is exiting footwear in the first half of 2027 to focus on core apparel, and tariff refunds flattered both earnings and gross margin. For apparel brands, it's a clear case of newer rivals taking share when the core line stops feeling fresh, and of cutting categories to protect the one that matters.",
+          "tags": [
+            "apparel",
+            "earnings",
+            "lululemon",
+            "tariffs"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "id": "tiktok-shop-account-health-update-dec15",
+          "category": "commerce-trends",
+          "title": "TikTok Shop changes how violations hit Account Health Rating from December 17, and drops the 48-hour warning on January 4",
+          "source": "ChannelX",
+          "url": "https://channelx.world/2026/12/tiktok-shop-account-health-rating-update/",
+          "summary": "From December 17, more violation types can lower a seller's Account Health Rating, some will cost more points than before, and notices will show the score impact. The lowest tier's penalty changes from a permanent selling ban to a 14-day one, and from January 4 sellers lose the 48-hour pre-alert before milestone enforcement. If you sell on TikTok Shop, review open violations and listing policies now, in the middle of peak season.",
+          "tags": [
+            "tiktok-shop",
+            "marketplace",
+            "seller-policy"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "id": "amazon-ai-image-checks-upload-dec14",
+          "category": "ai-merchandising",
+          "title": "Amazon will check product images at upload from January 19 and may offer an AI-corrected main image",
+          "source": "Third Party Report",
+          "url": "https://thirdpartyreport.com/news/2026/12/amazon-image-compliance-checks-at-upload-january-19/",
+          "summary": "Starting January 19, 2027, sellers get real-time feedback when a product image breaks Amazon's guidelines as they create or edit listings in Seller Central. For main images with a non-white background or with text, logos, graphics or watermarks, Amazon will try to offer an AI-generated corrected image that sellers can accept or replace. Audit main images before then so listings aren't held or hidden, and check any AI correction before accepting it.",
+          "tags": [
+            "amazon",
+            "product-images",
+            "listings",
+            "ai"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "id": "amex-offers-in-chatgpt-dec14",
+          "category": "agentic-commerce",
+          "title": "American Express lets card members find and enroll in Amex Offers inside ChatGPT",
+          "source": "Frequent Miler",
+          "url": "https://frequentmiler.com/amex-launches-chatgpt-integration-for-finding-amex-offers/",
+          "summary": "Eligible US card members can connect the Amex plugin in ChatGPT, ask about Amex Offers and enroll in them, and ChatGPT can surface relevant offers while people shop. That puts card-linked merchant offers in front of shoppers at the moment they're researching a purchase in an AI assistant. If you fund card-linked offers, expect them to show up in AI shopping conversations and track that redemption separately.",
+          "tags": [
+            "american-express",
+            "chatgpt",
+            "offers",
+            "payments"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "id": "shopify-forms-verify-existing-customers-dec14",
+          "category": "marketing-automation",
+          "title": "Shopify Forms can now verify existing customers by email before updating their details and marketing consent",
+          "source": "Shopify Changelog",
+          "url": "https://changelog.shopify.com/posts/securely-update-existing-customers-with-shopify-forms",
+          "summary": "Shopify Forms now checks an existing customer's email before a form submission updates eligible customer information and marketing consent. That closes a gap where anyone typing a known email could change someone else's record or consent. If you collect sign-ups or preference updates with Shopify Forms, test the flow so returning customers can finish it without friction.",
+          "tags": [
+            "shopify",
+            "forms",
+            "email-marketing",
+            "consent"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-14"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "headline": "Monday Signal Brief",
