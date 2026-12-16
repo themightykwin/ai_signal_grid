@@ -1,6 +1,141 @@
 {
-  "updatedAt": "2026-12-15T08:00:00-06:00",
+  "updatedAt": "2026-12-16T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-12-16",
+      "headline": "Wednesday Signal Brief",
+      "lead": "Shoppers are still spending, and more of it is moving online. November retail sales were flat only because gas got cheaper, while online and other nonstore sales ran 11.7% ahead of last year, and a record 173.8 million people are expected to shop on Super Saturday. Trust is the weak spot: Mirakl found 72% of AI shoppers hit a stale price or an out-of-stock item, card-testing attacks keep climbing, and The Range, Wilko and Homebase are the latest retailers to lose customer data.",
+      "items": [
+        {
+          "id": "census-november-retail-sales-dec16",
+          "category": "commerce-trends",
+          "title": "November retail sales were flat at $748.7 billion as gas got cheaper, while online and other nonstore sales rose 11.7% from a year ago",
+          "source": "U.S. Census Bureau",
+          "url": "https://www.census.gov/retail/sales.html",
+          "summary": "Advance Census figures put November retail and food services sales at $748.7 billion, virtually unchanged from October but up 6.2% from November 2025, and the flat month is mostly lower gas station receipts. Nonstore retailers, the line that holds online sellers, rose about 0.9% on the month and about 11.7% year over year, nearly double the overall pace. Compare your own year-over-year growth with that 11.7% before judging how your holiday is going.",
+          "tags": [
+            "retail-sales",
+            "holiday",
+            "consumer-spending",
+            "online-sales"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "id": "mirakl-harris-ai-holiday-shoppers-dec16",
+          "category": "agentic-commerce",
+          "title": "Harris Poll for Mirakl: 49% of online Black Friday shoppers used AI, and 72% of AI shoppers hit a problem like out-of-stock items or expired prices",
+          "source": "Mirakl",
+          "url": "https://www.mirakl.com/news/holiday-season-2026-half-online-shoppers-used-ai-but-three-in-four-ai-shoppers-hit-problem/",
+          "summary": "A Harris Poll survey of more than 4,000 shoppers in France, Germany, the UK and the US found that 49% of online Black Friday shoppers used an AI assistant, and 72% of recent AI shoppers ran into at least one problem, most often a product that was out of stock or a price or promotion that was out of date. Only 8% let AI place an order without approving it first. Keep stock levels and promo end dates current in your product feeds through the last holiday weeks, because stale data now shows up inside AI answers.",
+          "tags": [
+            "ai-shopping",
+            "product-data",
+            "holiday",
+            "consumer-research"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "id": "signifyd-fraud-card-testing-dec15",
+          "category": "agentic-commerce",
+          "title": "Signifyd: fraud pressure on retailers is up 33% and card-testing attacks up 175%, as legitimate shoppers start sending AI agents too",
+          "source": "The Times of Innovation",
+          "url": "https://timesofinnovation.com/articles/ai-fraud-pressure-rises-33-as-retailers-rewrite-bot-rules",
+          "summary": "Signifyd's transaction data shows fraud pressure on retailers up 33% and card-testing attacks up 175% in the first third of 2026 compared with the same stretch of 2025. Its SVP Nicole Jass says the old rule that bots are bad no longer holds, because real customers now send AI agents to shop for them. Review your card-testing and bot-blocking rules so they stop attacks without turning away legitimate agent traffic.",
+          "tags": [
+            "fraud",
+            "card-testing",
+            "bots",
+            "ai-agents"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "id": "range-wilko-homebase-breach-dec16",
+          "category": "commerce-trends",
+          "title": "The Range, Wilko and Homebase warn customers that account and order data was accessed in a cyber breach",
+          "source": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c6gm30dg29rlo",
+          "summary": "CDS Superstores, which owns The Range, Wilko and Homebase, told customers an unauthorised third party accessed systems holding online account and order data, including names, contact details and addresses, plus cardholder names, expiry dates and masked card numbers for The Range. Full card numbers and security codes were not affected, and the company says its systems are running as usual again. Audit what customer and payment data your store and apps actually keep, and have a customer notice drafted before you ever need one.",
+          "tags": [
+            "security",
+            "data-breach",
+            "retail",
+            "trust"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "id": "nrf-super-saturday-record-dec14",
+          "category": "commerce-trends",
+          "title": "NRF expects a record 173.8 million shoppers on Super Saturday, with shoppers only about half done with holiday buying",
+          "source": "National Retail Federation",
+          "url": "https://nrf.com/media-center/press-releases/record-174-million-consumers-plan-to-shop-on-super-saturday",
+          "summary": "NRF and Prosper Insights expect a record 173.8 million people to shop on Super Saturday, the last Saturday before Christmas, up from 158.9 million expected last year. Shoppers had finished only about 51% of their holiday shopping by early December, and 45% plan to do the rest online. If your shipping cutoffs are still ahead, push gift messaging and clear delivery dates this week, then switch to gift cards and digital options once they pass.",
+          "tags": [
+            "holiday",
+            "super-saturday",
+            "consumer-spending",
+            "shipping-cutoffs"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "id": "fed-tariff-passthrough-spending-dec14",
+          "category": "commerce-trends",
+          "title": "Fed research: tariffs raised merchandise prices nearly 1%, and shoppers cut real spending by nearly 3%",
+          "source": "PYMNTS",
+          "url": "https://www.pymnts.com/news/retail/2026/federal-reserve-finds-tariff-fears-take-toll-retail-sales/",
+          "summary": "Federal Reserve research published December 11 estimates that about 20% of 2025 tariffs were passed on to consumers, raising prices on the merchandise studied by nearly 1%, while inflation-adjusted spending and quantities bought each fell nearly 3%. Clothing, toys and electronics were among the categories where people bought less, and the most tariff-worried consumers cut back regardless of their actual exposure. Price increases can cost more volume than the math suggests, so test smaller increases or bundles before raising list prices.",
+          "tags": [
+            "tariffs",
+            "pricing",
+            "consumer-spending",
+            "apparel"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "id": "warc-retail-media-201bn-dec14",
+          "category": "commerce-trends",
+          "title": "WARC: retail media spend will reach $201.8 billion in 2026, while social ad spend grows faster at 23.9%",
+          "source": "InternetRetailing",
+          "url": "https://internetretailing.net/retail-media-ad-spend-to-top-200bn-as-global-advertising-market-grows-12-5/",
+          "summary": "WARC Media forecasts global retail media ad spend up 13.4% to $201.8 billion in 2026, slowing to 9.9% growth in 2027. Social media spend is growing faster, up 23.9% to $403.5 billion, with search up 13.7% to $294.7 billion. Check your cost per acquisition by channel before you set next year's budget, since the fastest-growing channels are where competition for ad space is heaviest.",
+          "tags": [
+            "retail-media",
+            "ad-spend",
+            "social-ads",
+            "budgeting"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-14"
+        },
+        {
+          "id": "openai-skydive-computer-use-dec15",
+          "category": "ai-foundations",
+          "title": "OpenAI launches Skydive, a ChatGPT feature that operates a computer more than 10 times faster than its earlier computer-use tools",
+          "source": "The National",
+          "url": "https://www.thenationalnews.com/future/technology/2026/12/15/openai-launches-skydive-as-fastest-way-for-ai-to-operate-a-computer/",
+          "summary": "OpenAI's Skydive lets ChatGPT on macOS carry out tasks on a computer from voice or text, finishing in about two minutes what took its earlier computer-use tools around 11. It is available to Pro users outside the EEA, the UK and Switzerland and to business premium users, with Windows support in the works. Agents like this browse ordinary websites the way a person does, so make sure your product pages and checkout work without hover-only menus or pop-ups that block the path.",
+          "tags": [
+            "openai",
+            "computer-use",
+            "ai-agents",
+            "chatgpt"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-15"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "headline": "Tuesday Signal Brief",
