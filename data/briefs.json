@@ -1,6 +1,131 @@
 {
-  "updatedAt": "2026-12-16T08:00:00-06:00",
+  "updatedAt": "2026-12-17T08:00:00-06:00",
   "briefs": [
+    {
+      "date": "2026-12-17",
+      "headline": "Thursday Signal Brief",
+      "lead": "Price is doing the steering a week before Christmas. Most shoppers see higher gift prices and are holding spending flat, more of them are financing the holidays with buy now, pay later, and delivery promises are now a fight over cutoffs and fees, from Walmart's Christmas Eve express window to Amazon's warnings over a New York delivery bill. On the AI side, Adobe is selling brands a way to tell real shopping agents from bad bots and still close the sale.",
+      "items": [
+        {
+          "id": "adobe-commerce-business-agent-dec17",
+          "category": "agentic-commerce",
+          "title": "Adobe launches a Commerce Business Agent that identifies shoppers' personal AI agents, offers them tailored pricing and lets brands control the transaction",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/adobe-launches-ai-agent-help-brands-sell-via-personal-shopping-agents-2026-12-16/",
+          "summary": "Adobe added the Commerce Business Agent and agent-optimization tools to CX Enterprise; they recognize personal shopping agents, track agent traffic and flag where they get stuck on a site. The tools support the Personal Agent Protocol used by Meta's Muse, so verified agents can sign in through OAuth instead of tripping bot checks at checkout, and Adobe forecasts agent traffic to ecommerce sites will double every two to three weeks. Check whether your bot protection is blocking legitimate agents before you buy anything new.",
+          "tags": [
+            "adobe",
+            "ai-agents",
+            "personal-agent-protocol",
+            "bot-management",
+            "checkout"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "id": "cnbc-holiday-gift-prices-survey-dec17",
+          "category": "commerce-trends",
+          "title": "CNBC survey: 71% of voters see or expect higher holiday gift prices, and 34% of shoppers plan to spend less",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
+          "summary": "The CNBC All-America Economic Survey, taken December 4–8, found 71% of registered voters have seen or expect higher gift prices, up from 68% a year ago. About half plan to keep holiday spending flat and 34% plan to spend less, while 46% of those spending more say it is only because prices are higher. Shoppers are buying the same amount for more money, so price and value messaging should carry the final week of promotions.",
+          "tags": [
+            "holiday",
+            "pricing",
+            "consumer-spending",
+            "survey"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-15"
+        },
+        {
+          "id": "bnpl-january-hangover-klarna-ftc-dec17",
+          "category": "commerce-trends",
+          "title": "Holiday buy now, pay later spending is set to reach $21.3 billion online, while the FTC settles with Klarna for $16 million over buyer-protection claims",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/markfaithfull/2026/12/16/for-whom-the-bill-tolls-as-shoppers-face-january-comedown-over-bnpl/",
+          "summary": "Adobe Analytics forecasts $21.3 billion in online BNPL spending this season, and LendingTree reports 47% of users made a late payment in the past year. Pay-in-four plans push December purchases into January bills, and the FTC announced a $16 million settlement with Klarna over allegedly misleading buyer-protection claims. If BNPL drives a big share of your orders, expect softer January demand and review how your checkout describes BNPL protections.",
+          "tags": [
+            "bnpl",
+            "klarna",
+            "payments",
+            "ftc",
+            "holiday"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "id": "nyc-delivery-protection-act-amazon-dec17",
+          "category": "commerce-trends",
+          "title": "New York City Council is set to vote on a delivery driver bill that Amazon warns could add up to $5 an order in fees and slow deliveries",
+          "source": "Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64223534/amazon-stock-slides-whats-going-on",
+          "summary": "The bill, expected to pass on Thursday according to Reuters, would make delivery operators choose between employing drivers directly, using established carriers like UPS, independent contractors, or truly independent subcontractors. Amazon says it threatens its Delivery Service Partner model, 40 local delivery businesses and 5,000 jobs, and has told New Yorkers to expect fees of up to $5 an order. Brands that ship heavily into New York should watch for carrier surcharges and slower delivery estimates there.",
+          "tags": [
+            "amazon",
+            "last-mile",
+            "delivery",
+            "regulation",
+            "new-york"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "id": "walmart-christmas-eve-express-delivery-dec17",
+          "category": "commerce-trends",
+          "title": "Walmart takes Express Delivery orders until 4 p.m. on Christmas Eve, with standard shipping open until December 21 and returns through January 31",
+          "source": "Walmart",
+          "url": "https://corporate.walmart.com/news/2026/12/last-minute-holiday-shopping",
+          "summary": "Walmart will deliver in as little as 30 minutes on orders placed by 4 p.m. local time on December 24, keeps same-day pickup and delivery open until noon that day, and offers $10 off qualifying orders of $35 or more. Standard shipping runs until 12:30 p.m. on December 21 for Christmas arrival, and most purchases made October 1 to December 31 can be returned through January 31, 2027. That is the late-season promise smaller stores compete against, so post clear cutoffs and push gift cards or digital gifts once shipping closes.",
+          "tags": [
+            "walmart",
+            "holiday",
+            "shipping-cutoffs",
+            "returns",
+            "delivery"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "id": "google-ai-mode-shopping-ads-favicons-dec17",
+          "category": "ai-merchandising",
+          "title": "Google AI Mode now shows website favicons on Shopping ads at the bottom of answers and in the ads carousel",
+          "source": "Search Engine Watch",
+          "url": "https://searchenginewatch.com/google-ai-mode-shopping-ads-now-show-website-favicons/",
+          "summary": "Shopping ads inside Google's AI Mode answers are now showing advertisers' favicons, following the same change Google made to Shopping ads in regular search earlier this year. Bing has also been testing favicons on its Shopping ads. Your favicon is now part of your ad creative, so make sure it is crisp and recognizable at small sizes.",
+          "tags": [
+            "google",
+            "ai-mode",
+            "shopping-ads",
+            "favicon",
+            "paid-search"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-16"
+        },
+        {
+          "id": "gladly-shopify-ai-shopping-app-dec17",
+          "category": "ai-merchandising",
+          "title": "Gladly launches a self-serve AI shopping and support app in the Shopify App Store that charges only when the AI resolves an issue",
+          "source": "Practical Ecommerce",
+          "url": "https://www.practicalecommerce.com/new-ecommerce-tools-december-16-2026",
+          "summary": "The Gladly app recommends products, lets shoppers check out inside the chat, tries to save the sale when an item is out of stock, answers order questions around the clock and hands off to staff when needed. Brands get 30 days free and then pay only when the AI resolves an issue. Outcome-based pricing makes an AI support pilot cheaper to test, but measure resolution quality before handing it your order questions.",
+          "tags": [
+            "shopify",
+            "gladly",
+            "ai-chat",
+            "customer-service",
+            "apps"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "headline": "Wednesday Signal Brief",
