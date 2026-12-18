@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-17T08:00:00-06:00",
+  "updatedAt": "2026-12-18T14:00:42+00:00",
   "briefs": [
+    {
+      "date": "2026-12-18",
+      "headline": "Friday Signal Brief",
+      "lead": "Security and trust are colliding with the final holiday rush. More than 20 brands in Britain reported pre-Christmas breaches in 10 days—including a Yotpo intrusion exposing shopper contact and order data—just as BBC News linked a record surge in hacks to AI offensive tools like Artex. At the same time, OpenAI says it cut ChatGPT agent bot-blocking rates by more than half across the top 1,000 websites, while Nike's 11% revenue drop and Amazon's two-day Super Saturday push show how unforgiving consumer demand has become.",
+      "items": [
+        {
+          "id": "yotpo-christmas-retail-breach-wave-dec18",
+          "category": "commerce-trends",
+          "title": "Yotpo breach hits retailers as more than 20 brands in Britain report pre-Christmas cyber incidents",
+          "source": "The Record",
+          "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+          "summary": "At least 22 brands operating in Britain warned customers of cyber incidents over the past 10 days, largely through breaches at shared software suppliers. Reviews and loyalty vendor Yotpo disclosed an intrusion affecting merchants including TM Lewin, Liverpool FC, the Wimbledon shop and Ann Summers, exposing shopper names, emails, phone numbers and order details, while a separate breach at payment firm Apexx exposed data on roughly 575,000 airline passengers. Audit every marketing, loyalty and reviews app connected to your store, rotate API keys for affected vendors, and cut unnecessary data permissions.",
+          "tags": [
+            "security",
+            "yotpo",
+            "third-party-apps",
+            "loyalty",
+            "customer-data"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "id": "openai-chatgpt-agent-bot-blocking-dec18",
+          "category": "agentic-commerce",
+          "title": "OpenAI says it cut ChatGPT agent bot-blocking rates by more than half across the top 1,000 websites",
+          "source": "The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/18/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
+          "summary": "OpenAI head of app platform Glen Coates said the company cut bot-blocking rates by more than half over a couple of weeks in November across the top 1,000 sites, while building ways to signal that a visiting AI agent is authorized by an authentic ChatGPT user for shopping and bookings. Blanket third-party agent bans remain in place at major holdouts including Amazon, eBay and United Airlines. Review your bot rules so you separate verified shopping agents from hostile scrapers instead of treating all automated traffic the same.",
+          "tags": [
+            "openai",
+            "chatgpt",
+            "ai-agents",
+            "bot-management",
+            "shopping"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "id": "nike-q2-fy27-direct-digital-decline-dec17",
+          "category": "commerce-trends",
+          "title": "Nike's Q2 revenue falls 11% to $11 billion as NIKE Direct drops 9% and digital sales slide 13%",
+          "source": "NIKE, Inc.",
+          "url": "https://about.nike.com/en/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results",
+          "summary": "Nike reported fiscal 2027 second-quarter revenue of $11.0 billion, down 11% year over year, with wholesale down 12% to $6.6 billion and NIKE Direct down 9% to $4.2 billion as digital sales fell 13%. Gross margin edged up 20 basis points to 40.8% on lower product costs and lower North America tariffs, partly offset by heavier discounting, while marketing spend dropped 10% to $1.2 billion. Even global apparel leaders are feeling promo pressure and softer direct traffic, which makes repeat-purchase efficiency more valuable than paid acquisition alone.",
+          "tags": [
+            "nike",
+            "earnings",
+            "dtc",
+            "apparel",
+            "tariffs"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "id": "bazaarvoice-tiktok-shop-us-sampling-dec17",
+          "category": "commerce-trends",
+          "title": "Bazaarvoice becomes a US TikTok Shop sampling partner and adds review syndication to product listings",
+          "source": "eCommerce News",
+          "url": "https://e-commerce.news/story/bazaarvoice-becomes-tiktok-shop-sampling-partner-in-us",
+          "summary": "Brands on US TikTok Shop can now distribute products through Bazaarvoice sampling programs to gather customer reviews, photos and videos for TikTok Shop product pages, and syndicate existing ratings and imagery straight onto listings. Bazaarvoice cited an 85% year-over-year increase in US TikTok Shop purchases during Black Friday and Cyber Monday. If you sell on TikTok Shop, syndicating existing social proof closes the cold-start gap on new SKUs much faster than waiting for organic reviews.",
+          "tags": [
+            "tiktok-shop",
+            "bazaarvoice",
+            "reviews",
+            "social-commerce",
+            "ugc"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "id": "amazon-two-day-super-saturday-deals-dec17",
+          "category": "commerce-trends",
+          "title": "Amazon expands Super Saturday into a two-day December 19–20 event with up to 50% off and Christmas arrival badges",
+          "source": "Amazon",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-super-saturday-2026-holiday-deals",
+          "summary": "Amazon is stretching Super Saturday across both December 19 and 20 with deals up to 50% off home, kitchen and electronics, up to 40% off premium items, up to 20% off select gift cards and extra Prime-exclusive offers. Product pages highlight \"Arrives before Christmas\" labels for last-minute buyers. Independent stores that can no longer guarantee Christmas shipping should pivot weekend promos immediately to digital gift cards or post-holiday delivery.",
+          "tags": [
+            "amazon",
+            "holiday-sales",
+            "super-saturday",
+            "shipping-cutoffs",
+            "promotions"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "id": "artex-ai-hacking-tools-breach-surge-dec18",
+          "category": "ai-foundations",
+          "title": "AI hacking frameworks like Artex are driving a record surge in automated cyberattacks",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+          "summary": "Security researchers told BBC News that Agentic Offensive Frameworks such as Artex let low-skilled attackers turn a chatbot into a persistent hacker that tests vulnerabilities across servers simultaneously, compressing multi-week intrusions into hours. UK regulators logged 3,270 cyber incident reports before September, nearly matching the full-year record, and Horizon3 reported a sharp jump in attack volume over the past 30 days. Assume automated scanning is probing your storefront, admin accounts and SaaS integrations continuously, and enforce MFA and least-privilege access everywhere.",
+          "tags": [
+            "cybersecurity",
+            "ai-agents",
+            "artex",
+            "fraud",
+            "infrastructure"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "id": "shopify-rollout-previews-flow-triggers-dec16",
+          "category": "marketing-automation",
+          "title": "Shopify adds shareable rollout previews and new \"updated\" triggers in Shopify Flow",
+          "source": "Shopify Changelog",
+          "url": "https://changelog.shopify.com/",
+          "summary": "Shopify merchants can now preview an online store rollout while browsing and share a review link with teammates before launch, and Shopify Flow gained new \"updated\" triggers for companies, inventory transfers, shipments, pages, blogs and articles. Shopify also updated theme template duplication on December 17 to carry over existing translations automatically. Use shareable rollout links to QA holiday-to-January storefront swaps without touching the live theme.",
+          "tags": [
+            "shopify",
+            "shopify-flow",
+            "rollouts",
+            "storefront",
+            "workflow"
+          ],
+          "significance": "low",
+          "publishedAt": "2026-12-16"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "headline": "Thursday Signal Brief",
