@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-18T14:00:42+00:00",
+  "updatedAt": "2026-12-21T14:06:33+00:00",
   "briefs": [
+    {
+      "date": "2026-12-21",
+      "headline": "Monday Signal Brief",
+      "lead": "AI is widening the gap between discovery, checkout, and security heading into the final days of the holiday rush. Shopify rolled out preapproved AI-agent spend permissions with OpenAI even as holiday data shows AI-referred traffic converts 72% better while agent-completed checkout remains under 0.5% of orders. At the same time, attackers are using AI to scale checkout card skimmers and third-party vendor breaches—from 100+ skimmed sites to Woolworths' $116 million outage—while retailers brace for an 18.6% holiday return wave and shifting traffic toward value leaders.",
+      "items": [
+        {
+          "id": "shopify-spend-permissions-ai-agents-dec21",
+          "category": "agentic-commerce",
+          "title": "Shopify launches spend permissions so shoppers can preapprove AI agent purchases, starting with OpenAI's dots in ChatGPT",
+          "source": "Shopifreaks",
+          "url": "https://www.shopifreaks.com/shopify-launches-spend-permissions-that-let-shoppers-preapprove-ai-agent-purchases-starting-with-openais-dots-in-chatgpt/",
+          "summary": "Shopify introduced spend permissions that let shoppers preauthorize AI agents—starting with OpenAI's dots in ChatGPT—to place recurring reorders or price-drop buys under weekly, monthly, or overall caps managed on shop.com. Under Shopify's terms, shoppers remain responsible for purchases within their preset limits even if an agent misreads a request, and merchants see these orders simply as ChatGPT orders without knowing whether approval happened live or in advance. Check how ChatGPT-attributed orders show up in your Shopify Admin and make sure your returns and customer-support playbooks account for preapproved agent buys.",
+          "tags": [
+            "shopify",
+            "openai",
+            "chatgpt",
+            "spend-permissions",
+            "agentic-checkout"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-19"
+        },
+        {
+          "id": "ai-card-skimmers-major-checkouts-dec21",
+          "category": "commerce-trends",
+          "title": "AI-powered credit card skimmers return across 100+ ecommerce sites, including Lowe's, Spectrum and Vevor",
+          "source": "PYMNTS",
+          "url": "https://www.pymnts.com/cybersecurity/2026/credit-card-skimmer-attacks-make-ai-powered-comeback/",
+          "summary": "Security firm InfoHawk found altered payment-card processing files on more than 100 popular websites—including lowes.com, spectrum.com and vevor.com, which drew 77 million visitors last month—and warned AI lets attackers scan thousands of third-party vendors at scale, with one search-marketing vendor's hosted files for seven sites rewritten in about eight minutes. PYMNTS Intelligence adds that 63% of ecommerce merchants plan to increase fraud-management technology spending as third-party script exposure grows. Inventory every marketing, analytics and experimentation script that can execute near checkout, restrict script permissions with Content Security Policy headers, and remove unused vendor tags.",
+          "tags": [
+            "security",
+            "checkout",
+            "card-skimmers",
+            "third-party-scripts",
+            "fraud"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-20"
+        },
+        {
+          "id": "ai-holiday-referrals-vs-agent-checkout-gap-dec21",
+          "category": "agentic-commerce",
+          "title": "AI-referred Cyber Monday traffic converted 72% better, but agent-completed checkouts stayed under 0.5%",
+          "source": "AInvest",
+          "url": "https://www.ainvest.com/news/ai-sent-the-shoppers-the-agents-barely-bought-2612/",
+          "summary": "Adobe Analytics data shows AI-referred Cyber Monday retail traffic jumped 91%, converted 72% better, and generated 103% more revenue per visit, yet Stripe Link agent orders totaled only about $20 million across Black Friday through Cyber Monday out of $48.6 billion in US Cyber Week online spend. Adyen reported agent transactions remained under 0.5% of volume, while a Salesforce survey found 73% of consumers still will not hand an AI agent their card details. Prioritize clean product feeds, pricing accuracy and fast landing pages to capture high-intent AI referral clicks now rather than over-investing in autonomous checkout.",
+          "tags": [
+            "adobe",
+            "stripe",
+            "adyen",
+            "ai-referrals",
+            "conversion"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-20"
+        },
+        {
+          "id": "openai-chatgpt-for-marketing-launch-dec21",
+          "category": "marketing-automation",
+          "title": "OpenAI launches ChatGPT for Marketing with a brand-context plugin and partner tool integrations",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/market-beyond-your-means/",
+          "summary": "OpenAI introduced ChatGPT for Marketing, pairing an OpenAI-built Marketing plugin with partner plugins so teams can connect customer research, brand guidelines, templates and past campaign performance directly inside ChatGPT to plan, create and measure campaigns. Instead of re-uploading briefs on every prompt, teams point the plugin to where their brand context lives so outputs stay consistent across channels. If your team already uses ChatGPT for copy and campaign briefs, centralize your brand guide, audience notes and top-performing ads before testing the plugin.",
+          "tags": [
+            "openai",
+            "chatgpt",
+            "marketing-ops",
+            "creative",
+            "campaigns"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "id": "nrf-holiday-returns-climb-18-6-percent-dec21",
+          "category": "commerce-trends",
+          "title": "Retailers brace for holiday returns to climb to 18.6% of sales, costing 15% of item price to process",
+          "source": "Chain Store Age",
+          "url": "https://chainstoreage.com/nrf-retailers-bracing-increase-holiday-returns",
+          "summary": "Preliminary research from the National Retail Federation and ReturnPro estimates 18.6% of holiday sales will be returned this season, up from 16.8% last year, with returns costing an average of 15% of a product's sales price in labor and transportation. Nearly all retailers (94%) are adjusting operations—48% are hiring seasonal returns staff, 40% are partnering with 3PLs, and 46% are extending return windows, up from 37% in 2025. Before December 26 hits, tighten size and fit guidance on top-returned SKUs and steer eligible returners toward instant exchanges or store credit.",
+          "tags": [
+            "returns",
+            "nrf",
+            "margins",
+            "holiday-2026",
+            "operations"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-17"
+        },
+        {
+          "id": "comscore-walmart-temu-etsy-holiday-traffic-dec21",
+          "category": "commerce-trends",
+          "title": "Walmart, Temu and Etsy were the only top-10 US digital retailers to grow unique visitors heading into the holidays",
+          "source": "EMARKETER",
+          "url": "https://www.emarketer.com/content/most-top-retail-sites-lost-shoppers-heading-holidays",
+          "summary": "Comscore data cited by EMARKETER shows Walmart (+1.1%), Temu (+3.4%) and Etsy (+2.1%) were the only top-10 US digital retail sites and apps to add unique visitors from September to October, as trading down reached its highest level since 2021 according to the Bank of America Institute. Shoppers are also doing more pre-visit deal checks before clicking a store, with Google reporting Gemini prompts like 'is this a good deal?' jumped 190% year over year on Black Friday. Audit your 2027 retail media mix and make sure your product pages spell out value, bundles and price comparisons clearly.",
+          "tags": [
+            "traffic",
+            "walmart",
+            "temu",
+            "etsy",
+            "consumer-spending"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-18"
+        },
+        {
+          "id": "woolworths-116m-outage-australia-retail-cyber-dec21",
+          "category": "commerce-trends",
+          "title": "Woolworths expects online outage to last into 2027 after $116 million sales hit as AI-driven attacks sweep Australian retail",
+          "source": "Yahoo News / Fortune",
+          "url": "https://www.yahoo.com/news/world/articles/swarms-ai-agents-drive-australia-084816656.html",
+          "summary": "Cyberattacks have hit more than 60 Australian organizations in recent weeks, with supermarket giant Woolworths—whose breach exposed about 14 million customers—now expecting online shopping to stay suspended until 2027 after losing roughly AU$180 million ($116 million) in sales since December 8. Aldi, Kmart and Australia's Department of Home Affairs also disclosed separate incidents, which officials and security leaders linked to AI-assisted attack swarms probing poorly maintained vendor and public-facing systems. Treat ecommerce downtime as a revenue-continuity risk by testing backup checkout and incident-response plans before Q1.",
+          "tags": [
+            "woolworths",
+            "security",
+            "outage",
+            "retail",
+            "vendor-risk"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-21"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "headline": "Friday Signal Brief",
