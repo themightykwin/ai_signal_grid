@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-21T14:06:33+00:00",
+  "updatedAt": "2026-12-22T14:06:37+00:00",
   "briefs": [
+    {
+      "date": "2026-12-22",
+      "headline": "Tuesday Signal Brief",
+      "lead": "Preliminary holiday scorecards show U.S. ecommerce outpacing stores by wide margins even as growth concentrates in specific categories. Mastercard SpendingPulse puts U.S. holiday retail up 5.7% with online sales jumping 13.7%, while Visa reports 5% overall growth and 9.8% online—yet apparel rose just 3% and Amazon's record 9.55% retail share came with its slowest Q3 gain in five years. Elsewhere, Amazon opened product discovery to outside AI agent Instinct on terms that block rivals and keep checkout on Amazon, while Google and Meta rolled out opt-out ad automations that require early-January checks.",
+      "items": [
+        {
+          "id": "mastercard-spendingpulse-holiday-sales-up-5-7-dec22",
+          "category": "commerce-trends",
+          "title": "Mastercard SpendingPulse: U.S. holiday retail sales rise 5.7% YoY, with ecommerce up 13.7%",
+          "source": "Mastercard / FT.com",
+          "url": "https://markets.ft.com/data/announce/detail?dockey=600-202612220811BIZWIRE_USPRX____20261222_BW042301-1",
+          "summary": "Preliminary Mastercard SpendingPulse data for November 1 through December 20 shows U.S. retail sales excluding autos and gas rose 5.7% year over year—the strongest holiday pace since 2022—with ecommerce climbing 13.7% versus 2.9% in stores. Growth was heavily skewed toward electronics and software (+18.4%), while traditional gifting lagged with apparel up 3% and jewelry up 1%, and spending peaked in November (+6.6%) before in-store traffic cooled in December. Benchmark your holiday results against your own category rather than the headline online number, and segment November promo buyers from December full-price shoppers before planning Q1 retention campaigns.",
+          "tags": [
+            "holiday-sales",
+            "mastercard",
+            "ecommerce-growth",
+            "apparel",
+            "consumer-spending"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "id": "visa-holiday-retail-spending-up-5-percent-dec22",
+          "category": "commerce-trends",
+          "title": "Visa reports U.S. holiday retail spending grew 5% YoY, with online sales up 9.8%",
+          "source": "WWD",
+          "url": "https://wwd.com/business-news/retail/holiday-2026-retail-sales-up-5-percent-visa-report-1239508853/",
+          "summary": "Visa's holiday retail report released Tuesday shows U.S. spending across all payment types increased 5% year over year—roughly 1.7% real growth after inflation—beating earlier 4% industry forecasts. Online sales rose 9.8% year over year, more than doubling the 4.5% growth in physical stores, while international markets also posted gains led by Brazil (+4.8%), the U.K. (+4.1%), and Canada (+3.6%). Use the gap between nominal and real growth when reviewing average order value so price increases do not mask flat unit demand.",
+          "tags": [
+            "visa",
+            "holiday-sales",
+            "online-spending",
+            "inflation",
+            "consumer-spending"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "id": "amazon-opens-ai-agent-access-instinct-dec22",
+          "category": "agentic-commerce",
+          "title": "Amazon opens product discovery to outside AI agent Instinct—as long as it excludes rivals",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-leave-out-rivals-225305949.html",
+          "summary": "After blocking outside AI shopping bots for most of the year, Amazon announced a deal letting U.S. users of personal AI assistant Instinct pull product recommendations from Alexa for Shopping. Those Amazon recommendations cannot appear alongside competing retailers' products, and shoppers still have to complete checkout on Amazon's app or site where sponsored ads run. Expect major marketplaces to negotiate walled-garden terms with third-party AI agents rather than open comparison feeds, making direct-to-consumer visibility in non-exclusive AI assistants even more important.",
+          "tags": [
+            "amazon",
+            "instinct",
+            "ai-agents",
+            "retail-media",
+            "agentic-commerce"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "id": "amazon-record-retail-share-slowing-growth-dec22",
+          "category": "commerce-trends",
+          "title": "Amazon hits a record 9.55% share of U.S. retail spending in Q3, but share gains slow to a five-year low",
+          "source": "PYMNTS",
+          "url": "https://www.pymnts.com/news/retail/2026/amazon-sets-retail-spending-record-as-growth-loses-steam/",
+          "summary": "PYMNTS Intelligence found Amazon reached a record 9.55% of U.S. retail spending in Q3 2026 and widened its lead over Walmart to 1.81 percentage points, the largest third-quarter gap yet. Still, Amazon's year-over-year share gain slowed to 0.21 percentage points—its smallest Q3 increase since 2021 and down from 0.82 points in Q2—after years of rapid expansion in apparel (+9.9 points since 2019), furniture (+12.7 points), and sporting goods (+15.1 points). As Amazon's easiest category gains plateau, expect steeper competition for sponsored placement and rising customer-acquisition costs on the marketplace.",
+          "tags": [
+            "amazon",
+            "walmart",
+            "market-share",
+            "retail-spending",
+            "marketplace"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "id": "google-meta-opt-out-ad-automations-dec22",
+          "category": "marketing-automation",
+          "title": "Google and Meta roll out opt-out ad automations for Shopping portfolios, Merchant Center images, and Meta Pixels",
+          "source": "JXT Group",
+          "url": "https://www.jxtgroup.com/this-week-google-meta-ads-dec-21-2026/",
+          "summary": "Google notified advertisers that Shopping campaigns inside portfolio bid strategies will inherit Smart Bidding Exploration and its ROAS tolerance starting January 18, 2027, while Merchant Center will auto-enable image upscaling for some accounts on January 14 (with sub-500x500 images still requiring manual replacement by January 31). Meanwhile, Meta is enabling Automatic Events on auto-upgraded Pixels after 30 days' notice unless advertisers opt out, creating AI-detected events that lack value and currency parameters. Audit Google Shopping portfolio bid strategies, Merchant Center image resolutions, and Meta Pixel auto-event settings before mid-January so default switches do not distort ROAS or conversion tracking.",
+          "tags": [
+            "google-ads",
+            "meta-ads",
+            "merchant-center",
+            "smart-bidding",
+            "meta-pixel"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-21"
+        },
+        {
+          "id": "pymnts-ai-store-shortlist-payment-options-dec22",
+          "category": "agentic-commerce",
+          "title": "AI influenced where 48% of shoppers bought, but 6 in 10 AI-assisted purchases still ended at Amazon",
+          "source": "PYMNTS",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-puts-payment-options-shopping-shortlist/",
+          "summary": "PYMNTS research combining Black Friday data and two years of payments tracking shows AI influenced where 48% of shoppers bought—more than what they bought (40%)—and encouraged shoppers to consider unfamiliar merchants. Even so, 6 in 10 AI-assisted purchases still closed at Amazon, with price getting a store onto the shortlist while familiar payment options and delivery terms won the final checkout. Pair competitive product pricing with prominent express wallets, BNPL, and clear shipping promises on product and cart pages so AI-referred first-time visitors convert instead of defaulting back to Amazon.",
+          "tags": [
+            "ai-shopping",
+            "amazon",
+            "payments",
+            "checkout-conversion",
+            "discovery"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "id": "dtc-c-suite-turnover-omnichannel-pressure-dec22",
+          "category": "commerce-trends",
+          "title": "DTC brands overhaul C-suites in 2026 as investor pressure shifts to omnichannel profit and exits",
+          "source": "Modern Retail",
+          "url": "https://www.modernretail.co/operations/brands-briefing-how-dtc-c-suite-turnover-in-2026-reflects-an-increased-pressure-to-deliver/",
+          "summary": "Modern Retail reports a wave of 2026 executive turnover across digitally native brands—including new CEOs or presidents at Rhone, Jupiter, and Khy and new CMOs at Skims and Vuori—as maturing DTC companies move beyond website-only playbooks. Boards and investors are hiring leaders who can manage retail wholesale partnerships, tariffs, fulfillment, value-conscious shoppers, and AI adoption while delivering returns or preparing for exits. Expect 2027 brand budgets to favor profitable channel mix, retail readiness, and contribution margin over pure top-line DTC acquisition.",
+          "tags": [
+            "dtc",
+            "leadership",
+            "omnichannel",
+            "wholesale",
+            "profitability"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-22"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "headline": "Monday Signal Brief",
