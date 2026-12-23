@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-22T14:06:37+00:00",
+  "updatedAt": "2026-12-23T13:58:54+00:00",
   "briefs": [
+    {
+      "date": "2026-12-23",
+      "headline": "Wednesday Signal Brief",
+      "lead": "Checkout security and AI plumbing are colliding just as holiday traffic peaks. Third-party script skimmers linked to QuickFetch turned up on payment pages at DigiCert, Barnes & Noble, Gap, and Lowe's, while Guitar Center disclosed a 4.37M-customer breach tied to a legacy API key and incident-response firms report a 5x jump in AI-assisted attack volume. At the same time, Shopify launched its Shell managed AI agent harness to reduce fragile third-party tool stacks, Checkout.com rolled out single-use agentic payment credentials with Twin, and a U.S. trade court opened up to $30B in IEEPA tariff refunds to smaller importers.",
+      "items": [
+        {
+          "id": "shopify-shell-managed-ai-agent-harness-dec23",
+          "category": "ai-merchandising",
+          "title": "Shopify launches 'Shell' managed AI agent harness so merchants can build custom pages, apps, and automations",
+          "source": "PYMNTS",
+          "url": "https://www.pymnts.com/news/retail/2026/shopify-gives-merchants-ai-agents-to-build-custom-software/",
+          "summary": "Shopify introduced Shell, the first release from Shopify Labs, letting merchants deploy teams of AI agents to build store pages, custom apps, and automations inside a managed harness connected to live store data. The launch is also Shopify's first step toward expanding its core infrastructure beyond physical goods into services, memberships, digital products, and courses while eliminating the need to maintain fragmented stacks of third-party tools and agents. Audit which custom apps or glue scripts you currently pay to maintain—a managed native harness could cut vendor sprawl and script risk over 2027.",
+          "tags": [
+            "shopify",
+            "shopify-labs",
+            "ai-agents",
+            "custom-apps",
+            "store-operations"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "id": "quickfetch-third-party-script-skimmers-major-retailers-dec23",
+          "category": "commerce-trends",
+          "title": "QuickFetch payment-card skimmers hit DigiCert, Barnes & Noble, Gap, and Lowe's through third-party vendor scripts",
+          "source": "Cyber Security News / Sansec",
+          "url": "https://cybersecuritynews.com/quickfetch-payment-card-attacks/",
+          "summary": "Ecommerce security firm Sansec reported on Dec. 22 that browser-side QuickFetch skimming code appeared on DigiCert's shopping cart via a compromised TransPerfect OneLink translation settings file, one day after attackers altered Clarip privacy scripts on Barnes & Noble and sister brands. Sansec also linked the campaign to earlier December checkout compromises across Gap's brands and Lowe's, noting the DigiCert skimmer used WebRTC to exfiltrate card details directly from the site's own payment form. Server-side monitoring alone misses client-side script tampering, so audit every third-party tag and vendor script touching checkout and verify CDN cache purges after any incident.",
+          "tags": [
+            "checkout-security",
+            "skimmers",
+            "third-party-scripts",
+            "sansec",
+            "pci"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "id": "guitar-center-4-37m-black-friday-ecommerce-breach-dec23",
+          "category": "commerce-trends",
+          "title": "Guitar Center discloses 4.37M-customer Black Friday ecommerce breach tied to a legacy API key",
+          "source": "The Record",
+          "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+          "summary": "Guitar Center filed breach notifications in four states revealing that a Nov. 27 attack on its ecommerce system exposed 4,372,397 people across online orders from 2015 through Nov. 27, 2026. Attackers used an API key embedded in a legacy cloud app to reach an internal search component, then exploited a publicly reachable legacy server to steal the transaction database and an encryption key that unlocked payment card numbers (though security codes were not included and most cards appeared expired). Rotate old API keys, retire or isolate legacy cloud services, and stop retaining decade-old payment data on internet-reachable infrastructure.",
+          "tags": [
+            "data-breach",
+            "guitar-center",
+            "api-security",
+            "legacy-systems",
+            "ecommerce-security"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "id": "us-extends-30b-ieepa-tariff-refunds-smaller-importers-dec23",
+          "category": "commerce-trends",
+          "title": "U.S. agrees to open up to $30B in IEEPA tariff refunds to smaller importers who never sued",
+          "source": "SupplyChainBrain / Reuters",
+          "url": "https://www.supplychainbrain.com/general-scm/global-trade-economics/article/16582686/us-agrees-to-extend-trump-tariff-refunds-for-smaller-importers",
+          "summary": "The U.S. government agreed to begin processing refunds for smaller importers previously excluded from reimbursements on IEEPA tariffs that the Supreme Court ruled unlawful, following Judge Richard Eaton's Dec. 18 trade court order. U.S. Customs and Border Protection has 60 days to update its electronic refund system so importers who never filed individual lawsuits can seek a share of up to $30 billion, though the government is still weighing an appeal. If your brand or suppliers imported goods under IEEPA tariffs, check entry records with your customs broker now so you are ready when CBP opens the portal.",
+          "tags": [
+            "tariffs",
+            "ieepa",
+            "importers",
+            "margins",
+            "supply-chain"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "id": "checkout-com-powers-twin-agentic-payments-whatsapp-dec23",
+          "category": "agentic-commerce",
+          "title": "Checkout.com powers French AI assistant Twin with single-use agentic payment credentials on WhatsApp",
+          "source": "FinTech Global",
+          "url": "https://fintech.global/2026/12/23/ai-agents-start-spending-as-checkout-com-powers-twin/",
+          "summary": "Checkout.com partnered with France-based AI personal assistant Twin to let consumers complete multi-retailer purchases inside WhatsApp without exposing their real payment card details to the agent. Each time a shopper approves an order, Checkout.com issues a scoped, single-use credential that arrives at merchants in standard payment formats without requiring a checkout overhaul. Single-use agentic tokens are quickly becoming the bridge that lets AI assistants buy on existing store rails without waiting for custom merchant integrations.",
+          "tags": [
+            "agentic-commerce",
+            "checkout-com",
+            "payments",
+            "whatsapp",
+            "ai-agents"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "id": "salesforce-20-percent-holiday-shoppers-use-ai-payments-trust-gap-dec23",
+          "category": "agentic-commerce",
+          "title": "Holiday AI shopping usage jumps to 20% of shoppers, but only 23% trust AI with payments",
+          "source": "CNN Business",
+          "url": "https://www.cnn.com/2026/12/22/business/ai-chatbot-gift-shopping",
+          "summary": "Salesforce found that roughly 20% of shoppers are using AI to assist with holiday purchases this season, up fourfold from 5% a year ago, as brands including Crocs, SharkNinja, and Amazon deploy shopping agents to answer product questions. Even so, only 23% of consumers told Visa they are comfortable letting AI handle payments, and companies like United Airlines and JPMorgan Chase have blocked third-party agents. Focus Q1 optimization on winning AI product discovery and comparison prompts while keeping your own checkout fast, clear, and trustworthy.",
+          "tags": [
+            "ai-shopping",
+            "salesforce",
+            "visa",
+            "consumer-behavior",
+            "holiday-2026"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "id": "ai-powered-hacks-overwhelm-incident-response-firms-dec23",
+          "category": "ai-foundations",
+          "title": "AI-powered cyberattacks overwhelm incident-response teams, driving a 5x jump in daily help requests at LevelBlue",
+          "source": "The Japan Times / Bloomberg",
+          "url": "https://www.japantimes.co.jp/business/2026/12/23/tech/ai-hacks-cyber-firms-victims/",
+          "summary": "Bloomberg reports that incident-response firms are struggling to keep up with AI-assisted intrusions: Palo Alto Networks' response arm is fielding more than 50 AI-related hack calls a day, Taiwan's TeamT5 is turning away prospective clients, and daily help requests at LevelBlue have jumped fivefold since early September. LevelBlue DFIR head Devon Ackerman said response firms are 'drowning a little bit' because human investigators cannot scale as fast as automated attacks. For ecommerce teams without an existing retainer, waiting until a breach hits means risking long queues when every hour of downtime costs revenue.",
+          "tags": [
+            "cybersecurity",
+            "ai-attacks",
+            "incident-response",
+            "risk",
+            "operations"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "headline": "Tuesday Signal Brief",
