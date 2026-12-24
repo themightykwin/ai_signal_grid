@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-23T13:58:54+00:00",
+  "updatedAt": "2026-12-24T14:01:38+00:00",
   "briefs": [
+    {
+      "date": "2026-12-24",
+      "headline": "Thursday Signal Brief",
+      "lead": "AI-driven cyberattacks and post-Christmas return pressure are hitting ecommerce teams in the same week. Cloudflare reported a 3,000% jump in incident-response requests since Dec. 1 as attackers use AI to mimic valid shoppers and probe lightly defended staging sites, while preventable U.S. retail returns reached $104B with shoppers using AI to fake damage photos. Meanwhile, UPS Happy Returns and FedEx are putting AI to work at the returns counter, brands are shifting holiday SMS to segmented microsales, and new data shows 89 million U.S. adults skipped a purchase over the past year out of fear of a card decline.",
+      "items": [
+        {
+          "id": "cloudflare-3000-percent-ai-cyberattack-surge-dec24",
+          "category": "ai-foundations",
+          "title": "Cloudflare reports a 3,000% jump in incident-response requests since Dec. 1 as AI attacks mimic real shoppers",
+          "source": "Business Insider",
+          "url": "https://www.businessinsider.com/cloudflare-cyberattacks-increase-3000-ai-cybersecurity-2026-12",
+          "summary": "Cloudflare said calls to its REACT Incident Response Unit rose 3,000% since Dec. 1—up from an average of one to two real attacks a day—driven by AI attack tools, new software flaws, and exposed credentials. Cloudforce One VP Blake Darché warned that the most dangerous traffic this month looked like it came from a valid customer, and noted attackers are heavily targeting lightly defended staging, dev, test, and QA sites alongside recent consumer-brand disruptions such as DoorDash. Audit what non-production environments are publicly reachable, lock down staging and admin access behind MFA or IP allowlists, and review bot-management rules that rely only on basic signatures.",
+          "tags": [
+            "cybersecurity",
+            "cloudflare",
+            "ai-attacks",
+            "staging-sites",
+            "bot-defense"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "id": "forbes-104b-preventable-returns-ai-fraud-dec24",
+          "category": "commerce-trends",
+          "title": "Preventable U.S. retail returns hit $104B as shoppers use AI to fake damage photos and 72% of retailers charge return fees",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/shelleykohan/2026/12/24/retailers-face-a-104-billion-returns-problem-and-shoppers-are-part-of-it/",
+          "summary": "Appriss Retail estimates total U.S. retail returns at roughly $732B, with about $104B classified as preventable abuse or fraud as shoppers increasingly use AI to generate fake damage photos and fraudulent refund requests. With holiday returns projected at 18.6% of sales and processing costs averaging 15% of item price, 72% of retailers charged return fees in 2025—though fees risk hurting loyalty, pushing some stores to tie free returns to membership programs. Review photo-proof refund workflows for signs of synthetic damage claims and tighten sizing, product descriptions, and exchange incentives ahead of January's return wave.",
+          "tags": [
+            "returns",
+            "return-fraud",
+            "ai-fraud",
+            "return-fees",
+            "margin"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "id": "modern-retail-sms-targeted-holiday-microsales-dec24",
+          "category": "marketing-automation",
+          "title": "Brands shift holiday SMS from sitewide blasts to segmented microsales and subscriber-only flash drops",
+          "source": "Modern Retail",
+          "url": "https://www.modernretail.co/marketing/brands-holiday-revenue-sms-flash-sales/",
+          "summary": "According to SMS-monitoring platform Tiny Texts, brands including Wayfair, ColourPop, Nest New York, and Favorite Daughter leaned into short, SMS-exclusive microsales and branded RCS drops this holiday season—such as Wayfair running five-hour SMS-only price drops not promoted over email. DTC brand Mila rotated single-day, value-added offers (pairing discounts with full-size gifts rather than deeper percentage cuts), reporting select offers converted 17% to 20% of clicks and that roughly 60% of its Cyber Week SMS revenue came the week before Black Friday. Replace repetitive sitewide percentage-off texts with shorter, segmented drops or gift-with-purchase offers that protect margin and reward subscribers.",
+          "tags": [
+            "sms",
+            "rcs",
+            "flash-sales",
+            "retention",
+            "holiday-marketing"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "id": "emarketer-ai-shopping-conversion-retailer-divide-dec24",
+          "category": "agentic-commerce",
+          "title": "AI-referred U.S. retail traffic converts 60% higher, but retailers remain split on how to capitalize",
+          "source": "eMarketer",
+          "url": "https://www.emarketer.com/content/ai-shopping-delivers-strong-sales-retailers-divided-over-how-capitalize",
+          "summary": "New research highlighted by eMarketer shows AI-referred traffic on U.S. retail sites converts 60% better than non-AI traffic, spends 59% more time on-site, and bounces 34% less (Adobe), while BCG found 7 in 10 frequent AI shoppers buy based on AI recommendations. PYMNTS data adds that 83% of U.S. adults using AI to shop changed at least one purchase choice—including 43% finding a better price, 27% switching brands, and 26% picking a different product. Track AI referrers separately in analytics and make sure product titles, specs, pricing, and FAQs are structured clearly so assistants can recommend your catalog accurately.",
+          "tags": [
+            "ai-shopping",
+            "conversion",
+            "adobe",
+            "brand-switching",
+            "product-data"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-22"
+        },
+        {
+          "id": "pymnts-ai-holiday-test-returns-counter-dec24",
+          "category": "ai-merchandising",
+          "title": "UPS Happy Returns, FedEx, and Amazon put AI agents to their first big post-Christmas test at the returns counter",
+          "source": "PYMNTS",
+          "url": "https://www.pymnts.com/news/retail/2026/ai-gets-its-first-big-holiday-test-at-the-returns-counter/",
+          "summary": "Heading into January's post-Christmas return surge, UPS-owned Happy Returns expanded its Return Vision AI into its Return Bar service, flagging suspicious return patterns so staff photograph items for AI comparison against the merchant's catalog without slowing refunds for honest shoppers. Meanwhile, FedEx Returns+ lets merchants embed AI-driven rules directly in their sites and apps to offer exchanges, store credit, or partial refunds based on item and return reason. Evaluate automated exchange-first return portals and risk-based refund holds before January return volume peaks.",
+          "tags": [
+            "returns",
+            "happy-returns",
+            "fedex",
+            "ai-agents",
+            "reverse-logistics"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "id": "nyc-delivery-protection-act-last-mile-ecommerce-dec24",
+          "category": "commerce-trends",
+          "title": "NYC's Delivery Protection Act targets last-mile contractors and could raise local ecommerce delivery costs",
+          "source": "Practical Ecommerce",
+          "url": "https://www.practicalecommerce.com/nyc-act-could-change-ecommerce-delivery",
+          "summary": "The New York City Council voted 41–8 to pass the Delivery Protection Act—which Mayor Zohran Mamdani has pledged to sign—requiring licenses for last-mile distribution facilities making 3,000 or more monthly NYC delivery stops and restricting how operators manage subcontracted delivery workers. Most provisions take effect 360 days after enactment, and while debate focused on Amazon's Delivery Service Partner network, any major carrier or 3PL running dense urban hubs could face higher compliance and labor costs. Watch for carrier urban-delivery surcharges and similar municipal bills if dense metro markets drive a large share of your orders.",
+          "tags": [
+            "logistics",
+            "last-mile",
+            "delivery-costs",
+            "regulation",
+            "amazon"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-23"
+        },
+        {
+          "id": "pymnts-credit-decline-fear-stops-89m-shoppers-dec24",
+          "category": "commerce-trends",
+          "title": "Fear of a card decline stopped 89 million U.S. adults from checking out over the past year",
+          "source": "PYMNTS",
+          "url": "https://www.pymnts.com/consumer-insights/2026/fear-of-credit-decline-stops-89-million-shoppers-before-checkout/",
+          "summary": "PYMNTS Intelligence found that roughly 89 million U.S. adults (33%) skipped at least one purchase over the past year because they worried their card would be declined, including 12% who pulled back three or more times. Another 103 million (38%) experienced an actual decline in the prior 12 months—and 69% of shoppers who suffered a decline later bypassed a purchase altogether, creating silent pre-checkout drop-off that never shows up in abandoned-cart reports. Surface debit, digital wallet, and installment payment options clearly on product and cart pages so budget-stretched shoppers see workable ways to pay before reaching checkout.",
+          "tags": [
+            "payments",
+            "checkout",
+            "conversion",
+            "consumer-spending",
+            "bnpl"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-22"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "headline": "Wednesday Signal Brief",
