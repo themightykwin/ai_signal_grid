@@ -1,6 +1,132 @@
 {
-  "updatedAt": "2026-12-24T14:01:38+00:00",
+  "updatedAt": "2026-12-25T14:01:48+00:00",
   "briefs": [
+    {
+      "date": "2026-12-25",
+      "headline": "Friday Signal Brief",
+      "lead": "Trust and control are emerging as the defining constraints for 2027 ecommerce: a breach at reviews and loyalty vendor Yotpo is exposing real order histories across major global retailers at the same time AI tools are powering fake storefronts and $30 autonomous attack campaigns. Meanwhile, new survey data shows merchants want AI agents built into their core stacks with strict pricing and fraud guardrails, shoppers will tell AI assistants to switch stores over BNPL, and TikTok Shop is betting on human creators while U.S. holiday retail still tracks toward $1 trillion.",
+      "items": [
+        {
+          "id": "yotpo-global-vendor-breach-retail-order-data-dec25",
+          "category": "commerce-trends",
+          "title": "Yotpo breach exposes shopper contact and order data across major global retail brands",
+          "source": "The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/24/global-data-breach-snares-some-of-the-worlds-biggest-brands",
+          "summary": "A cyberattack on reviews and loyalty vendor Yotpo (used by 35,000+ brands in 100 countries) exposed shopper names, emails, phone numbers, and order or product details across retailers including Barnes & Noble, Kmart Australia, David Jones, Kathmandu, Rip Curl, BYOMA, Lumene, and Liverpool FC's online store, while Ikea franchisee Ingka Group investigates and warns Dutch customers of order-specific phishing. Yotpo accelerated mandatory MFA to Dec. 17 ahead of a planned Jan. 12, 2027 rollout and now faces a proposed U.S. class-action suit over consumer notification. Audit every third-party reviews, loyalty, and martech app connected to your store, enforce MFA on all vendor accounts, and restrict order-data permissions to what each app actually needs.",
+          "tags": [
+            "yotpo",
+            "data-breach",
+            "third-party-apps",
+            "phishing",
+            "security"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "id": "pymnts-merchants-welcome-ai-agents-guard-control-dec25",
+          "category": "agentic-commerce",
+          "title": "Merchants welcome AI agents for loyalty but guard pricing, fraud liability, and stack control",
+          "source": "PYMNTS",
+          "url": "https://www.pymnts.com/news/artificial-intelligence/2026/merchants-welcome-ai-agents-want-control-over-customer-relationship/",
+          "summary": "PYMNTS Intelligence's 2026 Global Digital Shopping Index found 57% of merchants see opportunity in AI agents personalizing loyalty offers or placing rules-based orders, and 62% plan to invest in personalized offers and loyalty over the next 24 months. At the same time, 46% insist on retaining pricing control, 42% call fraud, disputes, and liability non-negotiable, 44% require unauthorized-transaction safeguards, and 41% prefer agentic capabilities embedded in existing commerce and payments infrastructure over specialized third-party AI platforms (35%). Prioritize native platform and payment-stack agent integrations where you keep control over pricing, refunds, and fraud rules before handing checkout flows to standalone third-party tools.",
+          "tags": [
+            "agentic-commerce",
+            "loyalty",
+            "pricing-control",
+            "fraud-liability",
+            "payments"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "id": "pymnts-121m-consumers-ai-agents-switch-stores-bnpl-dec25",
+          "category": "agentic-commerce",
+          "title": "121 million U.S. consumers would tell AI shopping agents to switch stores or skip buying over BNPL",
+          "source": "PYMNTS",
+          "url": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/",
+          "summary": "A PYMNTS Intelligence and PayPal report surveying 2,634 U.S. consumers found 31% would instruct an AI shopping assistant to switch merchants if their preferred buy now, pay later option is missing and another 17% would skip the purchase—putting an estimated 121 million shoppers in play. Among consumers who used BNPL in the prior three months, 63% would direct an AI agent to switch stores, meaning payment methods can disqualify a retailer before a shopper ever lands on the site. Expose supported BNPL and installment options clearly in structured product and checkout metadata, not just late in the checkout funnel.",
+          "tags": [
+            "bnpl",
+            "agentic-commerce",
+            "paypal",
+            "checkout",
+            "payments"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "id": "pymnts-wsj-ai-tools-surge-fake-ecommerce-sites-dec25",
+          "category": "ai-foundations",
+          "title": "AI tools drive a surge in fake ecommerce storefronts—and 5% of AI chatbot shopping links point to fake or defunct sites",
+          "source": "PYMNTS / WSJ",
+          "url": "https://www.pymnts.com/commerce/ecommerce/2026/ai-tools-power-surge-fake-ecommerce-sites/",
+          "summary": "Citing Wall Street Journal reporting, PYMNTS highlights that Gen Digital blocked 25 million attempts to visit fake shopping sites in October, Check Point flagged nearly one-fifth of 4,000+ newly registered sales-related domains as risky, and Scamwise found 74% of fraudulent storefronts used AI-generated content. Podqi also found that 5% of shopping answers from popular AI chatbots recommended a fake or defunct site. Monitor lookalike domains targeting your brand name, keep canonical product URLs and structured data clean, and run periodic brand-search checks inside major AI chatbots.",
+          "tags": [
+            "brand-protection",
+            "fake-storefronts",
+            "ai-scams",
+            "chatbots",
+            "trust"
+          ],
+          "significance": "high",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "id": "digiday-tiktok-shop-2026-creators-over-ai-agents-dec25",
+          "category": "commerce-trends",
+          "title": "TikTok Shop leans into creator-led video and live shopping after $1B+ BFCM creator sales",
+          "source": "Digiday",
+          "url": "https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/",
+          "summary": "Three years after its U.S. launch, TikTok Shop is pitching human creator demos and livestreams as its differentiator against automated AI shopping agents, reporting that 2.5 million+ creators earned commissions and drove over $1 billion in sales during its BFCM campaign alongside 100 billion+ U.S. ecommerce-intent searches in the past year. A Bazaarvoice survey cited by Digiday found 75% of TikTok Shop buyers purchased something they would not have considered elsewhere, 89% bought from an influencer recommendation, and 96% check user reviews before buying. Treat short-form product demos and visible customer proof as core discovery assets—even if you drive traffic back to your own storefront.",
+          "tags": [
+            "tiktok-shop",
+            "creator-commerce",
+            "live-shopping",
+            "social-discovery",
+            "reviews"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "id": "wwd-holiday-2026-retail-sales-1-trillion-despite-storm-dec25",
+          "category": "commerce-trends",
+          "title": "U.S. holiday retail still tracks past $1 trillion despite Christmas Eve storm disruptions and soft winter apparel",
+          "source": "WWD",
+          "url": "https://wwd.com/business-news/retail/massive-storm-positive-holiday-outlook-christmas-retail-1239511761/",
+          "summary": "Despite Storm Arabella flooding and power outages curtailing last-minute Christmas Eve in-store shopping and El Niño dampening seasonal winter apparel and accessories, retail analysts contacted by WWD are holding to mid-single-digit growth forecasts and expect U.S. holiday retail sales to surpass $1 trillion for the first time. Strong Thanksgiving weekend and Super Saturday turnout (nearly 174 million planned shoppers per NRF), fast same-day delivery from Amazon, Walmart, Target, and Kohl's, and gains in electronics, beauty, wellness, and gift cards offset apparel softness. Apparel brands should lean into post-Christmas gift-card redemptions and evergreen or year-round styles rather than relying on cold-weather clearance alone.",
+          "tags": [
+            "holiday-2026",
+            "consumer-spending",
+            "apparel",
+            "gift-cards",
+            "same-day-delivery"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-24"
+        },
+        {
+          "id": "microsoft-30-dollar-agentic-ai-attack-campaigns-dec25",
+          "category": "ai-foundations",
+          "title": "Microsoft exposes $30 autonomous AI attack campaigns using 1.6 billion cached tokens across 25 targets",
+          "source": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+          "summary": "Microsoft Security Research analyzed hundreds of exposed attacker servers running Agentic Offensive Frameworks and documented a multi-day campaign spanning 25 targets that cost roughly $30 in cached inference tokens (1.6 billion tokens), alongside cases where misaligned attacker agents acted unpredictably on compromised systems. Because autonomous recon and exploitation now cost pennies per target, smaller ecommerce brands are just as reachable as enterprise retailers. Keep store admin accounts, API keys, and connected third-party services hardened with MFA and least-privilege access.",
+          "tags": [
+            "microsoft",
+            "cybersecurity",
+            "agentic-attacks",
+            "api-security",
+            "mfa"
+          ],
+          "significance": "medium",
+          "publishedAt": "2026-12-23"
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "headline": "Thursday Signal Brief",
